@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SHREDRADAR // UK snow and lift status</title>
-  <meta name="description" content="Can you ski today? Live lift status, snow reports and a model snow forecast for the UK's natural-snow ski areas within reach of Leeds. Unofficial; always check the resort before you travel.">
+  <title>Crispin and Neil's SHREDRADAR // Can we ski this weekend?</title>
+  <meta name="description" content="Can we ski this weekend? Live lift status, snow reports and a model snow forecast for the UK's natural-snow ski areas within reach of Leeds. Unofficial; always check the resort before you travel.">
   <meta name="theme-color" content="#00F0FF">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,8 95,90 5,90' fill='%2300F0FF' stroke='%23111' stroke-width='8'/%3E%3Cpolygon points='50,8 66,38 34,38' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="SHREDRADAR">
+  <meta name="mobile-web-app-capable" content="yes">
   <link rel="preload" href="data/status.json" as="fetch" crossorigin>
   <link rel="preload" href="fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
@@ -40,6 +44,11 @@
           <p class="owners">Crispin and Neil’s</p>
           <h1 class="logo">SHRED<span>RADAR</span></h1>
           <p class="strap">LIVE LIFT STATUS FOR THE UK'S NATURAL-SNOW SPOTS WITHIN REACH OF LEEDS. NO FLUFF. NO BROCHURES.</p>
+          <button class="btn btn-install" id="install-btn" type="button" hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 7v8M8 11h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            Add to my home screen
+          </button>
+          <p class="offline-note" id="offline-note" hidden>No signal: showing the last report this phone saved.</p>
         </div>
         <section class="weekend box shadow" aria-labelledby="weekend-h">
           <div class="sticker" aria-hidden="true">WEEKEND VERDICT!</div>
@@ -101,6 +110,13 @@
       <div class="switch" id="cam-switch"></div>
       <a class="btn" id="cam-source" target="_blank" rel="noopener">Club website</a>
     </div>
+  </dialog>
+
+  <dialog class="help box shadow-lg" id="install-help" aria-labelledby="install-help-h">
+    <h2 id="install-help-h">Put SHREDRADAR on your home screen</h2>
+    <ol id="install-steps"></ol>
+    <p class="small">It opens like an app, and still shows the last report it saved when you've no signal.</p>
+    <button class="btn" type="button" id="install-help-close">Got it</button>
   </dialog>
 
   <script src="app.js" defer></script>

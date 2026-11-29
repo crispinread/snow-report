@@ -441,7 +441,11 @@ document.getElementById("cam-close").addEventListener("click", () => document.ge
 document.getElementById("cam").addEventListener("click", (e) => { if (e.target.id === "cam") e.target.close(); });
 
 fetch("data/status.json", { cache: "no-cache" })
-  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((r) => {
+    if (!r.ok) throw new Error(r.status);
+    document.getElementById("offline-note").hidden = !r.headers.get("X-From-Saved-Copy");
+    return r.json();
+  })
   .then((data) => {
     DATA = DEMO ? demoify(data) : data;
     document.getElementById("demo-banner").hidden = !DEMO;
@@ -452,3 +456,52 @@ fetch("data/status.json", { cache: "no-cache" })
     document.getElementById("grid").innerHTML = `<p class="box empty">Couldn't load the snow data (${esc(err.message)}). Try again in a minute, and check the resorts directly.</p>`;
     document.getElementById("weekend-text").textContent = "No data loaded.";
   });
+
+// ---------------------------------------------------------------- home screen (PWA)
+// sw.js keeps a copy of the page and the last data so it opens with no signal.
+if ("serviceWorker" in navigator && !DEMO) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+
+// The "Add to my home screen" button. Chrome, Edge and Samsung Internet (Android)
+// offer a real install prompt via "beforeinstallprompt". iPhones and iPads never
+// do, so there the button shows the Share > Add to Home Screen steps instead.
+const installBtn = document.getElementById("install-btn");
+const installHelp = document.getElementById("install-help");
+const isInstalled = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent)
+  || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); // iPadOS reports as a Mac
+const isPhone = matchMedia("(pointer: coarse)").matches;
+let installPrompt = null;
+
+function showInstallButton() { installBtn.hidden = isInstalled(); }
+if (isIOS || isPhone) showInstallButton();
+
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();          // stop the browser's own mini-banner; we use our button
+  installPrompt = e;
+  showInstallButton();
+});
+window.addEventListener("appinstalled", () => { installBtn.hidden = true; installPrompt = null; });
+
+installBtn.addEventListener("click", async () => {
+  if (installPrompt) {
+    installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    installPrompt = null;
+    if (outcome === "accepted") installBtn.hidden = true;
+    return;
+  }
+  const share = '<svg viewBox="0 0 24 24" width="18" height="18" aria-label="Share"><path d="M12 3v12M7 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v8h14v-8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>';
+  const steps = isIOS
+    ? [`Tap the <b>Share</b> button ${share} (bottom of the screen in Safari, top right in Chrome).`,
+       "Scroll down and tap <b>Add to Home Screen</b>.",
+       "Tap <b>Add</b>."]
+    : ["Open your browser's menu (usually <b>⋮</b> or <b>☰</b>).",
+       "Tap <b>Add to Home screen</b> or <b>Install app</b>.",
+       "Confirm."];
+  document.getElementById("install-steps").innerHTML = steps.map((s) => `<li>${s}</li>`).join("");
+  installHelp.showModal();
+});
+document.getElementById("install-help-close").addEventListener("click", () => installHelp.close());
+installHelp.addEventListener("click", (e) => { if (e.target === installHelp) installHelp.close(); });

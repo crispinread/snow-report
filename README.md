@@ -1,6 +1,6 @@
-# snow.crsp.in: SHREDRADAR
+# snow.crsp.in: Crispin and Neil's SHREDRADAR
 
-Can we ski today? A single page showing lift status, snow reports and a model snow forecast for the UK's natural-snow ski areas within reach of Leeds. It's unofficial: always check the resort before you travel.
+Can we ski this weekend? A single page showing lift status, snow reports and a model snow forecast for the UK's natural-snow ski areas within reach of Leeds. It's unofficial: always check the resort before you travel.
 
 ## How it works
 
@@ -37,6 +37,7 @@ python3 -m http.server -d site 8000                 # view at http://localhost:8
 - `scraper/forecast.py`: Open-Meteo request and the snow estimate.
 - `.github/workflows/`: GitHub runs these files. `scrape.yml` runs on a timer (cron times are UTC because GitHub only uses UTC). `test.yml` runs the tests when scraper code changes.
 - `netlify.toml`: tells Netlify to serve `site/` with no build command, and sets cache and security headers.
+- `site/manifest.webmanifest`, `site/sw.js`, `site/icons/`: make the page installable on a phone home screen (a "progressive web app"). The manifest gives the name and icons; the service worker keeps a copy of the page and the last data so it opens with no signal. If you rename or add a file the page needs, add it to `SHELL` in `sw.js`.
 - `site/data/history/`: one snapshot per day, kept for later trend views.
 
 ## When a resort changes its website
