@@ -347,6 +347,7 @@ function render() {
 
   const counts = {
     ALL: resorts.length,
+    FAV: resorts.filter((r) => r.info.favourite).length,
     WORTH: resorts.filter((r) => r._verdict.key === "worth").length,
     SCOTLAND: resorts.filter((r) => r.info.category === "SCOTLAND").length,
     ENGLAND: resorts.filter((r) => r.info.category === "ENGLAND").length,
@@ -356,7 +357,8 @@ function render() {
     el.textContent = k === "ALL" ? `${counts.ALL}` : counts[k];
   });
 
-  const shown = resorts.filter((r) => filter === "ALL" || (filter === "WORTH" ? r._verdict.key === "worth" : r.info.category === filter));
+  const shown = resorts.filter((r) => filter === "ALL"
+    || (filter === "FAV" ? r.info.favourite : filter === "WORTH" ? r._verdict.key === "worth" : r.info.category === filter));
   const grid = document.getElementById("grid");
   grid.innerHTML = shown.length ? shown.map((r, i) => card(r, i, now)).join("")
     : `<p class="box empty">Nothing here right now. ${filter === "WORTH" ? "No resort is open with a fresh report." : ""}</p>`;

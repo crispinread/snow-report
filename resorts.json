@@ -3,6 +3,7 @@
   "resorts": [
     {
       "id": "weardale",
+      "favourite": true,
       "name": "Weardale Ski Club",
       "short": "Weardale",
       "category": "ENGLAND",
@@ -88,6 +89,7 @@
     },
     {
       "id": "glenshee",
+      "favourite": true,
       "name": "Glenshee Snowsports Centre",
       "short": "Glenshee",
       "category": "SCOTLAND",

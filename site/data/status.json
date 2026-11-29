@@ -80,7 +80,8 @@
       "name": "F2 tow",
       "image": "https://www.skiweardale.com/currentImage/f2.jpg"
      }
-    ]
+    ],
+    "favourite": true
    },
    "webcam_stills": [
     {
@@ -730,7 +731,8 @@
      "snow_forecast": "https://www.snow-forecast.com/resorts/Glenshee/6day/mid",
      "sais": "https://www.sais.gov.uk/southern-cairngorms/",
      "mwis": "https://www.mwis.org.uk/forecasts/scottish/southeastern-highlands"
-    }
+    },
+    "favourite": true
    },
    "forecast": {
     "source": {
