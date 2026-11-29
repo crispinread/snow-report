@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHREDRADAR // UK snow and lift status</title>
+  <meta name="description" content="Can you ski today? Live lift status, snow reports and a model snow forecast for the UK's natural-snow ski areas within reach of Leeds. Unofficial; always check the resort before you travel.">
+  <meta name="theme-color" content="#00F0FF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,8 95,90 5,90' fill='%2300F0FF' stroke='%23111' stroke-width='8'/%3E%3Cpolygon points='50,8 66,38 34,38' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="data/status.json" as="fetch" crossorigin>
+  <link rel="preload" href="fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="ticker" role="region" aria-label="Headlines">
+    <div class="ticker-track" id="ticker"><span>LOADING THE LATEST REPORTS…</span></div>
+  </div>
+
+  <div class="wrap">
+    <svg class="deco a" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 95,90 5,90" fill="#00F0FF" stroke="#111" stroke-width="6"/><polygon points="40,15 85,95 0,95" fill="none" stroke="#FF007F" stroke-width="4"/></svg>
+    <svg class="deco b" viewBox="0 0 100 100" aria-hidden="true"><path d="M10,50 Q25,10 40,50 T70,50 T100,50" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/><path d="M10,70 Q25,30 40,70 T70,70 T100,70" fill="none" stroke="#FF007F" stroke-width="8" stroke-linecap="round"/></svg>
+
+    <div id="demo-banner" class="demo-banner" hidden>DEMO MODE: made-up big-day data, not real conditions. <a href="./">Back to the live page</a></div>
+
+    <header class="masthead box shadow-lg">
+      <div class="masthead-top">
+        <div class="tags">
+          <span class="tag-dark">UK snow &amp; lift status</span>
+          <span class="tag-pink">100% unfiltered gnar</span>
+        </div>
+        <div class="updated-stamp">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm-1 2v4.4l3.3 3.3 1.4-1.4-2.7-2.7V8h-2Z"/></svg>
+          CHECKED: <span id="generated">…</span>
+        </div>
+      </div>
+      <div class="masthead-grid">
+        <div>
+          <div class="kicker">Can we ski today?</div>
+          <h1 class="logo">SHRED<span>RADAR</span></h1>
+          <p class="strap">LIVE LIFT STATUS FOR THE UK'S NATURAL-SNOW SPOTS WITHIN REACH OF LEEDS. NO FLUFF. NO BROCHURES.</p>
+        </div>
+        <section class="weekend box shadow" aria-labelledby="weekend-h">
+          <div class="sticker" aria-hidden="true">WEEKEND VERDICT!</div>
+          <h2 id="weekend-h">SKIING THIS WEEKEND?</h2>
+          <p id="weekend-text">Loading…</p>
+          <div class="filters" role="group" aria-label="Filter resorts">
+            <button class="btn" data-filter="ALL" aria-pressed="true">All <span data-count="ALL"></span></button>
+            <button class="btn worth" data-filter="WORTH" aria-pressed="false">★ Worth it (<span data-count="WORTH">0</span>)</button>
+            <button class="btn" data-filter="SCOTLAND" aria-pressed="false">Scotland (<span data-count="SCOTLAND">0</span>)</button>
+            <button class="btn" data-filter="ENGLAND" aria-pressed="false">N. England (<span data-count="ENGLAND">0</span>)</button>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <div class="hazard" aria-hidden="true"></div>
+
+    <main id="grid" class="grid" aria-live="polite">
+      <noscript><p class="box empty">This page needs JavaScript to show the reports. The raw data is at <a href="data/status.json">data/status.json</a>.</p></noscript>
+    </main>
+
+    <footer class="colophon">
+      <div class="logo-sm">SHRED<span>RADAR</span> // UK</div>
+      <p class="warn">Unofficial personal page. Always check the resort before you travel.</p>
+      <p>Status, lifts and report text come from each resort's own report:
+        <span id="credits-list"></span>.
+        If a Scottish resort's own page can't be read, we use <a href="https://www.winterhighland.info/">Winterhighland</a>'s copy of its official report (data © the resort and Winterhighland Ltd). Nevis Range and The Lecht come from Winterhighland for now.
+        Snow forecast: <a href="https://open-meteo.com/">Open-Meteo</a> running the Met Office UKMO model. That's a computer model, not a resort report.</p>
+      <p>Data last checked <strong id="generated-foot">…</strong>. Reports are re-checked at roughly 06:30, 08:00, 12:00 and 17:30.</p>
+      <details>
+        <summary>How the verdict works</summary>
+        <ul>
+          <li><strong>Worth it</strong>: lifts open (or beginner lifts only, or declared for today/tomorrow) and the report is less than 24 hours old.</li>
+          <li><strong>Watch it</strong>: closed, but the model shows 10cm or more of snow at the top of the hill in the next 3 days.</li>
+          <li><strong>Swerve it</strong>: closed, the closure is less than a week old, and the model shows less than 10cm.</li>
+          <li><strong>Check the source</strong>: no live data, we couldn't read the report, or it's too old to trust (24 hours if open, a week if closed).</li>
+          <li><strong>Read the report</strong>: lifts are running but the report mentions restrictions, like "season pass holders only" or "do not travel".</li>
+          <li>Cards are greyed out when the report is more than 24 hours old. Weardale's status is read from the volunteers' free-text report with simple keyword rules, so read their words.</li>
+          <li>The weekend box uses these verdicts from Thursday. Monday to Wednesday it's too early, so it counts resorts with 5cm or more forecast by Sunday instead.</li>
+        </ul>
+      </details>
+      <p style="margin-bottom:0">No cookies, no tracking. Made for friends. <a href="?demo=1">See what a big day looks like (demo)</a>.</p>
+    </footer>
+  </div>
+
+  <dialog class="cam" id="cam" aria-labelledby="cam-title">
+    <div class="cam-bar">
+      <div class="title"><span class="dot rec" aria-hidden="true"></span><span id="cam-title">Webcam</span></div>
+      <button class="cam-close" id="cam-close" aria-label="Close webcam">X CLOSE</button>
+    </div>
+    <div class="crt">
+      <div class="loading" id="cam-loading">TUNING IN…</div>
+      <img id="cam-img" alt="">
+      <div class="scan" aria-hidden="true"></div>
+      <div class="hud"><span id="cam-time"></span><span class="brand">SHREDRADAR CAM</span></div>
+    </div>
+    <p class="cam-note">Still image from the club's own webcam, loaded only when you open this (it's a big file on a weak signal).</p>
+    <div class="cam-foot">
+      <div class="switch" id="cam-switch"></div>
+      <a class="btn" id="cam-source" target="_blank" rel="noopener">Club website</a>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

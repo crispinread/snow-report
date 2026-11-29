@@ -1,0 +1,20 @@
+# Runs the parser tests when scraper code changes (not on data commits).
+name: Tests
+
+on:
+  push:
+    paths: ["scraper/**", "requirements*.txt", "resorts.json", ".github/workflows/test.yml"]
+  pull_request:
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: python -m pytest -q
