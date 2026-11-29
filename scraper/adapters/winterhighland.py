@@ -13,6 +13,7 @@ from datetime import date, timedelta
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from .base import (
+    fetch_and_parse,
     ParseError, clean, cm, dedupe_paragraphs, empty_result, feet_to_m, fetch,
     finish_from_lifts, html_to_text, make_lift, parse_uk_datetime,
 )
@@ -120,4 +121,4 @@ def parse(html: str, resort_id: str, name: str, *, today: date | None = None) ->
 
 
 def scrape(resort_id: str, name: str) -> dict:
-    return parse(fetch(url_for(resort_id)).text, resort_id, name)
+    return fetch_and_parse(url_for(resort_id), parse, resort_id, name)

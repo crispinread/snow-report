@@ -16,6 +16,7 @@ from datetime import date, timedelta
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from .base import (
+    fetch_and_parse,
     ParseError, clean, empty_result, fetch, parse_uk_datetime, uk_to_utc_iso, UK,
 )
 from datetime import datetime
@@ -126,6 +127,6 @@ def webcam_times() -> list[dict]:
 
 
 def scrape() -> dict:
-    result = parse(fetch(URL).text)
+    result = fetch_and_parse(URL, parse)
     result["webcam_stills"] = webcam_times()
     return result

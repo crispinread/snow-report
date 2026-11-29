@@ -11,7 +11,7 @@ from datetime import date
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from .base import ParseError, clean, empty_result, fetch, html_to_text, parse_uk_datetime, uk_to_utc_iso
+from .base import fetch_and_parse, ParseError, clean, empty_result, fetch, html_to_text, parse_uk_datetime, uk_to_utc_iso
 from .weardale import infer_status
 
 URL = "https://www.yadmoss.co.uk/snow-report"
@@ -60,4 +60,4 @@ def parse(html: str, *, today: date | None = None) -> dict:
 
 
 def scrape() -> dict:
-    return parse(fetch(URL).text)
+    return fetch_and_parse(URL, parse)

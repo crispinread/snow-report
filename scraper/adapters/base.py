@@ -296,3 +296,14 @@ def finish_from_lifts(result: dict, updated_local: datetime | None) -> dict:
     if updated_local:
         result["source_updated_at"] = uk_to_utc_iso(updated_local)
     return result
+
+
+def fetch_and_parse(url: str, parse_fn, *args, **kwargs):
+    """Fetch a page and parse it; if parsing fails, say what the server sent back."""
+    r = fetch(url)
+    try:
+        return parse_fn(r.text, *args, **kwargs)
+    except ParseError as e:
+        snippet = clean(re.sub(r"<[^>]+>", " ", r.text))[:200]
+        raise ParseError(f"{e} [HTTP {r.status_code}, {len(r.content)} bytes, "
+                         f"server={r.headers.get('server', '?')}: {snippet!r}]") from None
