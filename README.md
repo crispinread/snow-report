@@ -38,6 +38,7 @@ python3 -m http.server -d site 8000                 # view at http://localhost:8
 - `.github/workflows/`: GitHub runs these files. `scrape.yml` runs on a timer (cron times are UTC because GitHub only uses UTC). `test.yml` runs the tests when scraper code changes.
 - `netlify.toml`: tells Netlify to serve `site/` with no build command, and sets cache and security headers.
 - `site/manifest.webmanifest`, `site/sw.js`, `site/icons/`: make the page installable on a phone home screen (a "progressive web app"). The manifest gives the name and icons; the service worker keeps a copy of the page and the last data so it opens with no signal. If you rename or add a file the page needs, add it to `SHELL` in `sw.js`.
+- `site/og-image.jpg`: the picture shown when someone shares the link (1200×630, the size WhatsApp, iMessage, Slack and Facebook expect). The `og:` tags in `index.html` point to it.
 - `site/data/history/`: one snapshot per day, kept for later trend views.
 
 ## When a resort changes its website

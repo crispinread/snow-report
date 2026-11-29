@@ -7,7 +7,7 @@
 //   fails does it fall back to the saved copy, marked so the page can say so.
 // - Anything from another site (e.g. Weardale webcam stills) isn't touched.
 
-const CACHE = "shredradar-v1";
+const CACHE = "shredradar-v2";
 const SHELL = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "fonts/archivo-black.woff2", "fonts/permanent-marker.woff2",
