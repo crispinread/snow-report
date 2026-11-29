@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHRED REPORT // UK — Radical 90s Snow Forecast</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Archivo Black, Space Mono, Permanent Marker, Syne -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Permanent+Marker&family=Space+Mono:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp retro icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['"Archivo Black"', 'sans-serif'],
+                        'mono': ['"Space Mono"', 'monospace'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                    },
+                    colors: {
+                        'neon-pink': '#FF007F',
+                        'acid-yellow': '#EAFF00',
+                        'electric-cyan': '#00F0FF',
+                        'rad-purple': '#7000FF',
+                        'slime-green': '#00FF66',
+                        'ink-black': '#111111',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom 80s/90s Memphis & Ski-Zine Aesthetic Utilities */
+        body {
+            background-color: #f4f1ea;
+            background-image: 
+                radial-gradient(#111111 1.5px, transparent 1.5px),
+                radial-gradient(#FF007F 1.5px, #f4f1ea 1.5px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+            color: #111111;
+            overflow-x: hidden;
+        }
+
+        /* Halftone Pattern Overlay */
+        .bg-halftone {
+            background-image: radial-gradient(#111111 2px, transparent 2px);
+            background-size: 10px 10px;
+        }
+
+        .bg-halftone-pink {
+            background-image: radial-gradient(#FF007F 2px, transparent 2px);
+            background-size: 8px 8px;
+        }
+
+        /* Neo-Brutalist / 90s Zine Hard Shadows */
+        .shadow-zine {
+            box-shadow: 8px 8px 0px #111111;
+        }
+        .shadow-zine-lg {
+            box-shadow: 12px 12px 0px #111111;
+        }
+        .shadow-zine-pink {
+            box-shadow: 8px 8px 0px #FF007F;
+        }
+        .shadow-zine-cyan {
+            box-shadow: 8px 8px 0px #00F0FF;
+        }
+        .shadow-zine-sm {
+            box-shadow: 4px 4px 0px #111111;
+        }
+
+        /* Tactile Button Press */
+        .btn-zine {
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+        .btn-zine:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #111111;
+        }
+        .btn-zine:active {
+            transform: translate(4px, 4px);
+            box-shadow: 0px 0px 0px #111111;
+        }
+
+        /* Slanted Magazine Text Effects */
+        .text-stroke-black {
+            -webkit-text-stroke: 2px #111111;
+        }
+        .text-shadow-pop {
+            text-shadow: 4px 4px 0px #111111;
+        }
+        .text-shadow-pink {
+            text-shadow: 4px 4px 0px #FF007F;
+        }
+
+        /* Jagged Starburst / Sticker Badge */
+        .starburst {
+            clip-path: polygon(
+                50% 0%, 63% 12%, 82% 6%, 85% 24%, 100% 34%, 
+                91% 50%, 100% 66%, 85% 76%, 82% 94%, 63% 88%, 
+                50% 100%, 37% 88%, 18% 94%, 15% 76%, 0% 66%, 
+                9% 50%, 0% 34%, 15% 24%, 18% 6%, 37% 12%
+            );
+        }
+
+        /* Zigzag Divider */
+        .zigzag-border {
+            background: linear-gradient(135deg, #111111 25%, transparent 25%) -10px 0,
+                        linear-gradient(225deg, #111111 25%, transparent 25%) -10px 0,
+                        linear-gradient(315deg, #111111 25%, transparent 25%),
+                        linear-gradient(45deg, #111111 25%, transparent 25%);
+            background-size: 20px 20px;
+            background-color: #EAFF00;
+        }
+
+        /* Marquee Ticker Animation */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 24s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* CRT Scanline Effect for Webcam Modal */
+        .crt-scanlines {
+            background: linear-gradient(
+                rgba(18, 16, 16, 0) 50%, 
+                rgba(0, 0, 0, 0.35) 50%
+            ), linear-gradient(
+                90deg,
+                rgba(255, 0, 0, 0.06),
+                rgba(0, 255, 0, 0.02),
+                rgba(0, 0, 255, 0.06)
+            );
+            background-size: 100% 4px, 6px 100%;
+        }
+
+        @keyframes pulse-rec {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .animate-rec {
+            animation: pulse-rec 1.2s infinite;
+        }
+
+        /* Decorative Memphis Squiggle SVG background */
+        .memphis-strip {
+            background-image: repeating-linear-gradient(
+                -45deg,
+                #111111,
+                #111111 6px,
+                #EAFF00 6px,
+                #EAFF00 12px
+            );
+        }
+    </style>
+</head>
+<body class="font-mono antialiased selection:bg-neon-pink selection:text-white">
+
+    <!-- TOP RADICAL TICKER TAPE -->
+    <div class="bg-ink-black text-acid-yellow border-b-4 border-ink-black py-2 overflow-hidden relative z-30">
+        <div class="animate-marquee font-bold text-xs sm:text-sm tracking-widest uppercase">
+            <span class="mx-4">⚡ GNARLY WEATHER ALERT: POLAR VORTEX INBOUND FOR THE HIGHLANDS ⚡</span>
+            <span class="mx-4 text-electric-cyan">★ WAX YOUR PLANKS & CHECK YOUR EDGES ★</span>
+            <span class="mx-4 text-neon-pink">❄ NO FRIENDS ON A POWDER DAY ❄</span>
+            <span class="mx-4">🎿 LIVE MOUNTAIN CAMS UPDATED EVERY 15 MINS 🎿</span>
+            <span class="mx-4 text-slime-green">🔥 CAIRNGORM & GLENCOE GOING OFF THIS WEEKEND 🔥</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="mx-4">⚡ GNARLY WEATHER ALERT: POLAR VORTEX INBOUND FOR THE HIGHLANDS ⚡</span>
+            <span class="mx-4 text-electric-cyan">★ WAX YOUR PLANKS & CHECK YOUR EDGES ★</span>
+            <span class="mx-4 text-neon-pink">❄ NO FRIENDS ON A POWDER DAY ❄</span>
+            <span class="mx-4">🎿 LIVE MOUNTAIN CAMS UPDATED EVERY 15 MINS 🎿</span>
+            <span class="mx-4 text-slime-green">🔥 CAIRNGORM & GLENCOE GOING OFF THIS WEEKEND 🔥</span>
+        </div>
+    </div>
+
+    <!-- MAIN ZINE CONTAINER -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 relative">
+
+        <!-- FLOATING DECORATIVE MEMPHIS SHAPES (SVG) -->
+        <svg class="hidden lg:block fixed top-24 left-4 w-16 h-16 pointer-events-none opacity-80 z-0" viewBox="0 0 100 100">
+            <polygon points="50,5 95,90 5,90" fill="#00F0FF" stroke="#111111" stroke-width="6"/>
+            <polygon points="40,15 85,95 0,95" fill="none" stroke="#FF007F" stroke-width="4"/>
+        </svg>
+        <svg class="hidden lg:block fixed bottom-16 right-6 w-20 h-20 pointer-events-none opacity-80 z-0 rotate-12" viewBox="0 0 100 100">
+            <path d="M10,50 Q25,10 40,50 T70,50 T100,50" fill="none" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+            <path d="M10,70 Q25,30 40,70 T70,70 T100,70" fill="none" stroke="#FF007F" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+
+        <!-- HEADER / MAGAZINE MASTHEAD -->
+        <header class="relative bg-electric-cyan border-4 border-ink-black shadow-zine-lg p-5 sm:p-8 mb-8 transform -rotate-1">
+            <!-- Top Issue Stamp -->
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-4 border-ink-black pb-3 mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="bg-ink-black text-acid-yellow px-3 py-1 font-bold text-xs sm:text-sm uppercase tracking-wider">
+                        ISSUE #94 // WINTER EDITION
+                    </span>
+                    <span class="bg-neon-pink text-white border-2 border-ink-black px-2 py-0.5 font-bold text-xs uppercase hidden sm:inline-block">
+                        100% UNFILTERED GNAR
+                    </span>
+                </div>
+                <div class="font-bold text-xs sm:text-sm bg-white border-2 border-ink-black px-3 py-1 shadow-zine-sm">
+                    <i class="fa-solid fa-satellite-dish text-neon-pink mr-1"></i>
+                    UPDATED: <span id="last-updated-time">FRI 08:45 GMT</span>
+                </div>
+            </div>
+
+            <!-- Main Masthead Title & Weekend Verdict Banner -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7">
+                    <div class="inline-block bg-acid-yellow border-4 border-ink-black px-3 py-1 transform -rotate-2 mb-2 shadow-zine-sm">
+                        <span class="font-marker text-ink-black text-base sm:text-lg tracking-wide">UK & SCOTLAND BACKCOUNTRY BULLETIN</span>
+                    </div>
+                    <h1 class="font-display text-5xl sm:text-7xl md:text-8xl uppercase tracking-tighter leading-none text-white text-stroke-black text-shadow-pop italic">
+                        SHRED<span class="text-neon-pink">RADAR</span>
+                    </h1>
+                    <p class="mt-3 font-bold text-sm sm:text-base bg-white/90 border-2 border-ink-black p-2.5 inline-block shadow-zine-sm">
+                        NO FLUFF. NO TOURIST BROCHURES. ALL 9 REAL UK NATURAL-SNOW RESORTS & PENNINE CLUB TOWS.
+                    </p>
+                </div>
+
+                <!-- SKIING THIS WEEKEND? CALLOUT BOX -->
+                <div class="lg:col-span-5">
+                    <div class="bg-acid-yellow border-4 border-ink-black p-4 sm:p-5 shadow-zine transform rotate-1 relative">
+                        <!-- Corner Sticker -->
+                        <div class="absolute -top-4 -right-3 bg-neon-pink text-white border-2 border-ink-black px-3 py-1 font-marker text-sm transform rotate-6 shadow-zine-sm">
+                            WEEKEND VERDICT!
+                        </div>
+                        <h2 class="font-display text-2xl sm:text-3xl uppercase italic tracking-tight text-ink-black leading-none mb-2">
+                            SKIING THIS WEEKEND?
+                        </h2>
+                        <p id="weekend-summary-text" class="text-xs sm:text-sm font-bold mb-4 text-ink-black leading-snug">
+                            <span class="bg-slime-green border border-ink-black px-1.5 py-0.5">5 OF 9 UK SPOTS ARE FIRING!</span> Scottish highs are loaded & Raise in the Lakes has deep drift lines. Pennine club tows waiting on Saturday's front.
+                        </p>
+
+                        <!-- Interactive Filter & Storm Controls -->
+                        <div class="flex flex-wrap gap-2">
+                            <button id="btn-filter-all" onclick="setFilter('ALL')" class="btn-zine bg-ink-black text-white border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer">
+                                ALL 9 UK SPOTS
+                            </button>
+                            <button id="btn-filter-worth" onclick="setFilter('WORTH')" class="btn-zine bg-white text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer">
+                                ★ WORTH IT ONLY (<span id="worth-count">5</span>)
+                            </button>
+                            <button id="btn-filter-scotland" onclick="setFilter('SCOTLAND')" class="btn-zine bg-white text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer">
+                                SCOTLAND (5)
+                            </button>
+                            <button id="btn-filter-england" onclick="setFilter('ENGLAND')" class="btn-zine bg-white text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer">
+                                N. ENGLAND TOWS (4)
+                            </button>
+                            <button onclick="simulateStormDump()" class="btn-zine bg-neon-pink text-white border-2 border-ink-black px-3 py-1.5 text-xs font-bold uppercase cursor-pointer flex items-center gap-1.5">
+                                <i class="fa-solid fa-bolt"></i> <span id="storm-btn-label">SIMULATE POWDER DUMP</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- HAZARD STRIPE DIVIDER -->
+        <div class="h-4 w-full memphis-strip border-y-4 border-ink-black mb-8 shadow-zine-sm"></div>
+
+        <!-- RESORTS GRID (ALL 9 UK RESORTS & CLUB TOWS) -->
+        <main id="resorts-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+            <!-- Cards injected dynamically via JavaScript for full interactivity -->
+        </main>
+
+        <!-- FOOTER ZINE COLOPHON -->
+        <footer class="mt-14 bg-ink-black text-white border-4 border-ink-black p-6 shadow-zine-pink transform rotate-1">
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                <div>
+                    <span class="font-display text-2xl text-acid-yellow italic tracking-tight">SHRED<span class="text-neon-pink">RADAR</span> // UK</span>
+                    <p class="text-xs text-gray-300 mt-1">
+                        DATA AGGREGATED FROM MOUNTAIN PATROL TELEMETRY & VOLUNTEER CLUB TOW HOTLINES. RIDE AT YOUR OWN RISK.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="bg-electric-cyan text-ink-black font-bold text-[11px] px-3 py-1.5 border-2 border-white uppercase">
+                        GLENSHEE • GLENCOE • CAIRNGORM • NEVIS • LECHT • WEARDALE • YAD MOSS • RAISE • ALLENHEADS
+                    </span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- RETRO CRT / VHS LIVE WEBCAM MODAL -->
+    <div id="webcam-modal" class="fixed inset-0 bg-ink-black/85 backdrop-blur-xs z-50 hidden items-center justify-center p-4" onclick="closeWebcamModal(event)">
+        <div class="bg-acid-yellow border-4 border-ink-black shadow-zine-lg max-w-3xl w-full p-4 sm:p-6 relative transform -rotate-1" onclick="event.stopPropagation()">
+            
+            <!-- Top Window Bar -->
+            <div class="flex items-center justify-between bg-ink-black text-white px-4 py-2 mb-4 border-2 border-ink-black">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-neon-pink inline-block animate-rec"></span>
+                    <span class="font-bold text-xs sm:text-sm tracking-widest uppercase" id="modal-cam-title">
+                        CAM 01 // LIVE MOUNTAIN FEED
+                    </span>
+                </div>
+                <button onclick="closeWebcamModal()" class="bg-neon-pink text-white border-2 border-white px-2.5 py-0.5 font-display text-sm hover:bg-white hover:text-ink-black cursor-pointer">
+                    X CLOSE
+                </button>
+            </div>
+
+            <!-- Simulated VHS / CRT Mountain Monitor -->
+            <div class="relative bg-slate-900 border-4 border-ink-black overflow-hidden aspect-video shadow-zine-sm">
+                <!-- Dynamic SVG Mountain Scene (Generated per resort & weather state) -->
+                <div id="webcam-scene-container" class="w-full h-full"></div>
+
+                <!-- CRT Scanlines Overlay -->
+                <div class="absolute inset-0 crt-scanlines pointer-events-none"></div>
+
+                <!-- VHS HUD Overlay -->
+                <div class="absolute inset-0 p-4 flex flex-col justify-between pointer-events-none text-white font-mono">
+                    <div class="flex justify-between items-start">
+                        <div class="bg-ink-black/75 border border-white/40 px-2.5 py-1 text-xs sm:text-sm">
+                            <span class="text-neon-pink font-bold">● REC</span> [VHS-HQ] <span id="modal-cam-elev">ELEV: 1,108M</span>
+                        </div>
+                        <div class="bg-ink-black/75 border border-white/40 px-2.5 py-1 text-xs sm:text-sm text-acid-yellow font-bold" id="modal-cam-temp">
+                            TEMP: -4°C // WIND: 18 MPH
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-end">
+                        <div class="bg-ink-black/75 border border-white/40 px-2.5 py-1 text-xs">
+                            <div id="modal-cam-status" class="text-slime-green font-bold uppercase">VISIBILITY: CRYSTAL CLEAR</div>
+                            <div id="modal-cam-clock" class="text-gray-300">29 NOV 2026 09:34:12</div>
+                        </div>
+                        <div class="bg-neon-pink text-white border-2 border-ink-black px-2 py-0.5 font-marker text-xs sm:text-sm transform rotate-2">
+                            SHREDRADAR LIVE FEED
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Camera Switcher Strip -->
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap gap-2" id="modal-cam-switcher">
+                    <!-- Quick switch buttons injected via JS -->
+                </div>
+                <button onclick="closeWebcamModal()" class="btn-zine bg-electric-cyan text-ink-black border-2 border-ink-black px-4 py-1.5 font-bold text-xs uppercase cursor-pointer">
+                    BACK TO SNOW REPORT
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT APPLICATION LOGIC -->
+    <script>
+        // All 9 Real UK Natural-Snow Ski Areas (5 Scottish Centres + 4 Northern England Club Tows)
+        const standardResorts = [
+            {
+                id: 'glenshee',
+                name: 'GLENSHEE',
+                category: 'SCOTLAND',
+                badgeType: 'SCOTLAND RESORT',
+                region: 'CAIRNGORMS SOUTH // 36 RUNS • 22 LIFTS',
+                tilt: '-rotate-1',
+                accentBg: 'bg-acid-yellow',
+                accentText: 'text-ink-black',
+                baseDepthCm: 38,
+                upperDepthCm: 58,
+                surface: 'PACKED POWDER / WIND-SCOURED',
+                liftsOpen: '15 / 22 LIFTS',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 6, temp: '-1°C', wind: '22mph' },
+                    { day: 'SAT', icon: 'fa-cloud-sun', snowCm: 5, temp: '-2°C', wind: '18mph' },
+                    { day: 'SUN', icon: 'fa-snowflake', snowCm: 9, temp: '-3°C', wind: '24mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'BORDERLINE / WORTH IT',
+                verdictHeadline: 'ROCK SKIS & SEND!',
+                verdictSub: 'UK’s largest ski area! Glas Maol & Tiger holding decent drift lines. Watch wind-scoured crests.',
+                camName: 'CAIRNWELL CHAIR CAM',
+                elevation: '933M',
+                camTemp: '-2°C // WIND: 20 MPH',
+                camVisibility: 'PARTIAL SUN / FLAT LIGHT',
+                camWeatherType: 'packed'
+            },
+            {
+                id: 'glencoe',
+                name: 'GLENCOE MOUNTAIN',
+                category: 'SCOTLAND',
+                badgeType: 'SCOTLAND RESORT',
+                region: 'LOCHABER // SCOTLAND’S OLDEST • FLYPAPER',
+                tilt: 'rotate-1',
+                accentBg: 'bg-electric-cyan',
+                accentText: 'text-ink-black',
+                baseDepthCm: 68,
+                upperDepthCm: 118,
+                surface: 'FRESH POWDER / CHALK',
+                liftsOpen: '7 / 8 LIFTS',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 18, temp: '-4°C', wind: '15mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 24, temp: '-5°C', wind: '12mph' },
+                    { day: 'SUN', icon: 'fa-sun', snowCm: 6, temp: '-3°C', wind: '10mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'SEND IT! // 100% WORTH IT',
+                verdictHeadline: 'FULL SEND!!',
+                verdictSub: 'Main Basin & legendary Flypaper are loaded! Bluebird Sunday incoming—drop everything!',
+                camName: 'MAIN BASIN CLIFF CAM',
+                elevation: '1,108M',
+                camTemp: '-5°C // WIND: 12 MPH',
+                camVisibility: 'BLUEBIRD & DEEP',
+                camWeatherType: 'powder'
+            },
+            {
+                id: 'cairngorm',
+                name: 'CAIRNGORM MOUNTAIN',
+                category: 'SCOTLAND',
+                badgeType: 'SCOTLAND RESORT',
+                region: 'AVIEMORE // HIGH ALTITUDE 1,230M',
+                tilt: '-rotate-1',
+                accentBg: 'bg-slime-green',
+                accentText: 'text-ink-black',
+                baseDepthCm: 60,
+                upperDepthCm: 102,
+                surface: 'DEEP DRIFTS / GROOMED BOWLS',
+                liftsOpen: '9 / 11 LIFTS',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 14, temp: '-4°C', wind: '20mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 19, temp: '-6°C', wind: '16mph' },
+                    { day: 'SUN', icon: 'fa-cloud-sun', snowCm: 7, temp: '-4°C', wind: '14mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'SEND IT! // WORTH IT',
+                verdictHeadline: 'WAX THE PLANKS!',
+                verdictSub: 'Ptarmigan Bowl & White Lady riding fast and deep. Funicular & upper tows running full tilt.',
+                camName: 'PTARMIGAN BOWL CAM',
+                elevation: '1,097M',
+                camTemp: '-6°C // WIND: 16 MPH',
+                camVisibility: 'CRISP HIGHLAND AIR',
+                camWeatherType: 'powder'
+            },
+            {
+                id: 'nevis',
+                name: 'NEVIS RANGE',
+                category: 'SCOTLAND',
+                badgeType: 'SCOTLAND RESORT',
+                region: 'FORT WILLIAM // AONACH MÒR • BACK CORRIES',
+                tilt: 'rotate-1',
+                accentBg: 'bg-neon-pink',
+                accentText: 'text-white',
+                baseDepthCm: 52,
+                upperDepthCm: 110,
+                surface: 'STEEP CHALK / POWDER POCKETS',
+                liftsOpen: '9 / 12 LIFTS',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 16, temp: '-4°C', wind: '24mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 21, temp: '-5°C', wind: '19mph' },
+                    { day: 'SUN', icon: 'fa-cloud-sun', snowCm: 8, temp: '-3°C', wind: '15mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'SEND IT! // WORTH IT',
+                verdictHeadline: 'BACK CORRIES CALLING!',
+                verdictSub: 'Gondola spinning & Braveheart Chair loading for steep Back Corries lines. Bring fat skis!',
+                camName: 'AONACH MÒR SUMMIT CAM',
+                elevation: '1,190M',
+                camTemp: '-5°C // WIND: 19 MPH',
+                camVisibility: 'HIGH CLOUD / GOOD CONTRAST',
+                camWeatherType: 'powder'
+            },
+            {
+                id: 'lecht',
+                name: 'THE LECHT 2090',
+                category: 'SCOTLAND',
+                badgeType: 'SCOTLAND RESORT',
+                region: 'ABERDEENSHIRE // HIGH PASS 637M',
+                tilt: '-rotate-1',
+                accentBg: 'bg-electric-cyan',
+                accentText: 'text-ink-black',
+                baseDepthCm: 20,
+                upperDepthCm: 32,
+                surface: 'MACHINE GROOMED / THIN EDGES',
+                liftsOpen: '5 / 14 LIFTS',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-cloud', snowCm: 2, temp: '0°C', wind: '28mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 5, temp: '-2°C', wind: '22mph' },
+                    { day: 'SUN', icon: 'fa-cloud-sun', snowCm: 3, temp: '-1°C', wind: '18mph' }
+                ],
+                worthIt: false,
+                verdictBadge: 'BORDERLINE / SWERVE IT',
+                verdictHeadline: 'PARK LAPS ONLY!',
+                verdictSub: 'Punchy cruisers on the lower pass are open with snowmaking top-ups, but upper runs need a bigger dump.',
+                camName: '2090 BASE PASS CAM',
+                elevation: '637M',
+                camTemp: '-1°C // WIND: 24 MPH',
+                camVisibility: 'CLEAR ON THE PASS',
+                camWeatherType: 'packed'
+            },
+            {
+                id: 'weardale',
+                name: 'WEARDALE SKI CLUB',
+                category: 'ENGLAND',
+                badgeType: 'N. ENGLAND CLUB TOW',
+                region: 'SWINHOPE, N. PENNINES // "THREE VALLEYS OF ENGLAND"',
+                tilt: 'rotate-1',
+                accentBg: 'bg-acid-yellow',
+                accentText: 'text-ink-black',
+                baseDepthCm: 14,
+                upperDepthCm: 24,
+                surface: 'WIND-DRIFTED / HEATHER TIPS',
+                liftsOpen: 'TOWS ON STANDBY',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-cloud-rain', snowCm: 0, temp: '+2°C', wind: '30mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 7, temp: '-1°C', wind: '24mph' },
+                    { day: 'SUN', icon: 'fa-snowflake', snowCm: 5, temp: '-2°C', wind: '18mph' }
+                ],
+                worthIt: false,
+                verdictBadge: 'BORDERLINE // WATCH TOW LINE',
+                verdictHeadline: 'CHECK THE HOTLINE!',
+                verdictSub: 'Two volunteer button lifts in Swinhope Valley. Needs Saturday night’s Pennine snow band to fire up Sunday!',
+                camName: 'SWINHOPE VALLEY FENCE CAM',
+                elevation: '650M',
+                camTemp: '0°C // WIND: 26 MPH',
+                camVisibility: 'MISTY ON THE FELL',
+                camWeatherType: 'thin'
+            },
+            {
+                id: 'yadmoss',
+                name: 'YAD MOSS',
+                category: 'ENGLAND',
+                badgeType: 'N. ENGLAND CLUB TOW',
+                region: 'ALSTON, N. PENNINES // 600M POMA LIFT',
+                tilt: '-rotate-1',
+                accentBg: 'bg-neon-pink',
+                accentText: 'text-white',
+                baseDepthCm: 16,
+                upperDepthCm: 28,
+                surface: 'PATCHY DRIFTS / PEAT & GRASS',
+                liftsOpen: 'POMA CLOSED (HOLDING)',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-wind', snowCm: 1, temp: '+1°C', wind: '35mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 8, temp: '-2°C', wind: '25mph' },
+                    { day: 'SUN', icon: 'fa-snowflake', snowCm: 6, temp: '-2°C', wind: '19mph' }
+                ],
+                worthIt: false,
+                verdictBadge: 'SWERVE IT (FOR NOW)',
+                verdictHeadline: 'HOLD YOUR HORSES!',
+                verdictSub: 'England’s longest ski tow (600m Poma) needs another 15cm on the wide-open fell before the volunteers spin it.',
+                camName: 'TOP POMA BULLWHEEL CAM',
+                elevation: '740M',
+                camTemp: '-1°C // WIND: 31 MPH',
+                camVisibility: 'BLOWING SPINDLIFT',
+                camWeatherType: 'thin'
+            },
+            {
+                id: 'raise',
+                name: 'LAKE DISTRICT SKI CLUB – RAISE',
+                category: 'ENGLAND',
+                badgeType: 'N. ENGLAND CLUB TOW',
+                region: 'GLENRidding / HELVELLYN // HIGH LAKE BOWL',
+                tilt: 'rotate-1',
+                accentBg: 'bg-slime-green',
+                accentText: 'text-ink-black',
+                baseDepthCm: 35,
+                upperDepthCm: 65,
+                surface: 'PACKED CORN / WIND-PACKED BOWL',
+                liftsOpen: '1 / 1 BUTTON TOW (MEMBERS/DAY)',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 8, temp: '-2°C', wind: '22mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 12, temp: '-3°C', wind: '16mph' },
+                    { day: 'SUN', icon: 'fa-sun', snowCm: 3, temp: '-2°C', wind: '12mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'SEND IT! // WORTH THE HIKE',
+                verdictHeadline: 'EARN YOUR TURNS!',
+                verdictSub: '45-min hike from Glenridding pays off! High-altitude Helvellyn bowl is packed deep with mega Lakeland views.',
+                camName: 'RAISE SUMMIT BOWL CAM',
+                elevation: '842M',
+                camTemp: '-3°C // WIND: 16 MPH',
+                camVisibility: 'EPIC ULLSWATER VIEWS',
+                camWeatherType: 'packed'
+            },
+            {
+                id: 'allenheads',
+                name: 'SKI ALLENHEADS',
+                category: 'ENGLAND',
+                badgeType: 'N. ENGLAND CLUB TOW',
+                region: 'NORTHUMBERLAND // VILLAGE TOW BY THE PUB',
+                tilt: '-rotate-1',
+                accentBg: 'bg-electric-cyan',
+                accentText: 'text-ink-black',
+                baseDepthCm: 8,
+                upperDepthCm: 15,
+                surface: 'GREEN & WHITE / THIN COVER',
+                liftsOpen: '0 / 2 TOWS RUNNING',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-cloud-rain', snowCm: 0, temp: '+3°C', wind: '28mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 4, temp: '0°C', wind: '20mph' },
+                    { day: 'SUN', icon: 'fa-cloud', snowCm: 2, temp: '+1°C', wind: '16mph' }
+                ],
+                worthIt: false,
+                verdictBadge: 'SWERVE IT',
+                verdictHeadline: 'STRAIGHT TO THE PUB!',
+                verdictSub: 'Village-side volunteer tow needs a proper Pennine blizzard. Grab a pint at the Allenheads Inn instead.',
+                camName: 'VILLAGE SLOPE & PUB CAM',
+                elevation: '480M',
+                camTemp: '+2°C // WIND: 25 MPH',
+                camVisibility: 'DAMP & GREEN',
+                camWeatherType: 'thin'
+            }
+        ];
+
+        // Storm Dump Simulation State (All 9 UK Spots get hammered with snow!)
+        const stormDumpResorts = standardResorts.map((resort) => {
+            const boostBase = resort.category === 'SCOTLAND' ? 45 : 35;
+            const boostUpper = resort.category === 'SCOTLAND' ? 60 : 50;
+            return {
+                ...resort,
+                baseDepthCm: resort.baseDepthCm + boostBase,
+                upperDepthCm: resort.upperDepthCm + boostUpper,
+                surface: 'BOTTOMLESS UK BLOWER POWDER!',
+                liftsOpen: resort.category === 'SCOTLAND' ? 'ALL LIFTS SPINNING!' : 'VOLUNTEER TOWS FIRING!',
+                forecast: [
+                    { day: 'FRI', icon: 'fa-snowflake', snowCm: 28, temp: '-5°C', wind: '15mph' },
+                    { day: 'SAT', icon: 'fa-snowflake', snowCm: 24, temp: '-6°C', wind: '12mph' },
+                    { day: 'SUN', icon: 'fa-sun', snowCm: 8, temp: '-4°C', wind: '9mph' }
+                ],
+                worthIt: true,
+                verdictBadge: 'ALL-TIME // SEND IT!',
+                verdictHeadline: 'CALL IN SICK NOW!!',
+                verdictSub: `Once-in-a-decade polar storm! ${resort.name} is completely buried from top to bottom—drop everything and shred!`,
+                camTemp: '-6°C // WIND: 12 MPH',
+                camVisibility: 'OVERHEAD POWDER BLITZ',
+                camWeatherType: 'powder'
+            };
+        });
+
+        // App State
+        let isStormMode = false;
+        let currentFilter = 'ALL'; // 'ALL', 'WORTH', 'SCOTLAND', 'ENGLAND'
+        let activeWebcamId = null;
+
+        function getActiveResorts() {
+            return isStormMode ? stormDumpResorts : standardResorts;
+        }
+
+        // Filter Handler
+        function setFilter(filterType) {
+            currentFilter = filterType;
+            
+            const buttons = {
+                'ALL': document.getElementById('btn-filter-all'),
+                'WORTH': document.getElementById('btn-filter-worth'),
+                'SCOTLAND': document.getElementById('btn-filter-scotland'),
+                'ENGLAND': document.getElementById('btn-filter-england')
+            };
+
+            Object.keys(buttons).forEach(key => {
+                if (key === filterType) {
+                    buttons[key].className = key === 'WORTH'
+                        ? 'btn-zine bg-slime-green text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer'
+                        : 'btn-zine bg-ink-black text-white border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer';
+                } else {
+                    buttons[key].className = 'btn-zine bg-white text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-xs font-bold uppercase cursor-pointer';
+                }
+            });
+
+            renderResorts();
+        }
+
+        // Toggle Simulated Storm Dump
+        function simulateStormDump() {
+            isStormMode = !isStormMode;
+            const btnLabel = document.getElementById('storm-btn-label');
+            const summaryText = document.getElementById('weekend-summary-text');
+            const updatedTime = document.getElementById('last-updated-time');
+
+            if (isStormMode) {
+                btnLabel.textContent = 'RESET TO LIVE REPORT';
+                summaryText.innerHTML = `<span class="bg-neon-pink text-white border border-ink-black px-1.5 py-0.5">9 OF 9 UK SPOTS GOING OFF!</span> MEGA POLAR BLIZZARD ACTIVE! Scotland & every Pennine club tow are buried—cancel everything and shred!`;
+                updatedTime.textContent = 'LIVE // STORM OVERRIDE';
+            } else {
+                btnLabel.textContent = 'SIMULATE POWDER DUMP';
+                summaryText.innerHTML = `<span class="bg-slime-green border border-ink-black px-1.5 py-0.5">5 OF 9 UK SPOTS ARE FIRING!</span> Scottish highs are loaded & Raise in the Lakes has deep drift lines. Pennine club tows waiting on Saturday's front.`;
+                updatedTime.textContent = 'FRI 08:45 GMT';
+            }
+
+            renderResorts();
+        }
+
+        // Render Resort Cards
+        function renderResorts() {
+            const grid = document.getElementById('resorts-grid');
+            const resorts = getActiveResorts();
+
+            // Update worth-it counter
+            const worthCount = resorts.filter(r => r.worthIt).length;
+            document.getElementById('worth-count').textContent = worthCount;
+
+            let filtered = resorts;
+            if (currentFilter === 'WORTH') {
+                filtered = resorts.filter(r => r.worthIt);
+            } else if (currentFilter === 'SCOTLAND') {
+                filtered = resorts.filter(r => r.category === 'SCOTLAND');
+            } else if (currentFilter === 'ENGLAND') {
+                filtered = resorts.filter(r => r.category === 'ENGLAND');
+            }
+
+            grid.innerHTML = filtered.map((resort) => {
+                const totalNext3Days = resort.forecast.reduce((sum, d) => sum + d.snowCm, 0);
+
+                // Styling based on "Worth It" verdict
+                const verdictBoxBg = resort.worthIt ? 'bg-slime-green' : 'bg-neon-pink text-white';
+                const verdictStampBg = resort.worthIt ? 'bg-acid-yellow text-ink-black' : 'bg-ink-black text-acid-yellow';
+                const verdictIcon = resort.worthIt ? 'fa-fire-flame-curved' : 'fa-skull-crossbones';
+                const categoryBadgeStyle = resort.category === 'SCOTLAND'
+                    ? 'bg-rad-purple text-white'
+                    : 'bg-ink-black text-acid-yellow';
+
+                return `
+                <article class="bg-white border-4 border-ink-black shadow-zine-lg relative flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1 ${resort.tilt}">
+                    
+                    <!-- TOP CARD HEADER STRIP -->
+                    <div class="${resort.accentBg} ${resort.accentText} border-b-4 border-ink-black p-4 sm:p-5 relative">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                                    <span class="inline-block ${categoryBadgeStyle} border border-ink-black text-[10px] font-bold px-2 py-0.5 uppercase tracking-wider">
+                                        ${resort.badgeType}
+                                    </span>
+                                    <span class="inline-block bg-white text-ink-black border border-ink-black text-[10px] font-bold px-2 py-0.5 uppercase tracking-wider">
+                                        ${resort.region}
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-2xl sm:text-3xl uppercase tracking-tight leading-none">
+                                    ${resort.name}
+                                </h3>
+                            </div>
+                            <!-- Lifts Pill -->
+                            <div class="bg-white text-ink-black border-2 border-ink-black px-2.5 py-1 text-xs font-bold shadow-zine-sm shrink-0">
+                                <i class="fa-solid fa-cable-car mr-1 text-neon-pink"></i>${resort.liftsOpen}
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD BODY -->
+                    <div class="p-4 sm:p-5 space-y-5 flex-grow">
+                        
+                        <!-- 1. BASE SNOW REPORT + WEBCAM LINK ROW -->
+                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-stretch">
+                            <!-- Base Snow Box -->
+                            <div class="sm:col-span-7 bg-[#f4f1ea] border-2 border-ink-black p-3 shadow-zine-sm relative">
+                                <div class="text-[11px] font-bold uppercase text-gray-700 tracking-wider mb-1">
+                                    <i class="fa-solid fa-ruler-vertical text-neon-pink mr-1"></i> BASE SNOW REPORT
+                                </div>
+                                <div class="flex items-baseline gap-3">
+                                    <div>
+                                        <span class="font-display text-3xl sm:text-4xl text-ink-black">${resort.upperDepthCm}</span>
+                                        <span class="font-bold text-xs uppercase">CM UPPER</span>
+                                    </div>
+                                    <div class="text-xs font-bold bg-white border border-ink-black px-2 py-0.5">
+                                        BASE: ${resort.baseDepthCm}CM
+                                    </div>
+                                </div>
+                                <div class="mt-2 inline-block bg-ink-black text-acid-yellow text-xs font-bold px-2 py-0.5 uppercase">
+                                    ${resort.surface}
+                                </div>
+                            </div>
+
+                            <!-- Live Webcam Button Box -->
+                            <div class="sm:col-span-5 flex">
+                                <button onclick="openWebcamModal('${resort.id}')" class="btn-zine w-full bg-electric-cyan hover:bg-acid-yellow text-ink-black border-2 border-ink-black p-3 shadow-zine-sm flex flex-col items-center justify-center text-center cursor-pointer group">
+                                    <div class="flex items-center gap-1.5 bg-ink-black text-white px-2 py-0.5 text-[10px] font-bold uppercase mb-1.5">
+                                        <span class="w-2 h-2 rounded-full bg-neon-pink animate-rec"></span> LIVE FEED
+                                    </div>
+                                    <i class="fa-solid fa-video text-2xl mb-1 group-hover:scale-110 transition-transform"></i>
+                                    <span class="font-display text-sm uppercase leading-tight underline decoration-2">
+                                        WATCH WEBCAM
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 2. SNOW IN THE NEXT FEW DAYS (3-DAY FORECAST) -->
+                        <div class="border-2 border-ink-black bg-white p-3 shadow-zine-sm">
+                            <div class="flex items-center justify-between border-b-2 border-ink-black pb-1.5 mb-2.5">
+                                <span class="font-bold text-xs uppercase tracking-wider">
+                                    <i class="fa-solid fa-snowflake text-electric-cyan mr-1"></i> SNOW IN THE NEXT FEW DAYS
+                                </span>
+                                <span class="bg-acid-yellow border border-ink-black px-2 py-0.5 text-xs font-display">
+                                    +${totalNext3Days}CM TOTAL
+                                </span>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-2 text-center">
+                                ${resort.forecast.map(day => {
+                                    const hasSnow = day.snowCm > 0;
+                                    return `
+                                    <div class="border-2 border-ink-black p-2 ${hasSnow ? 'bg-electric-cyan/20' : 'bg-gray-100'}">
+                                        <div class="font-display text-xs uppercase bg-ink-black text-white py-0.5 mb-1.5">
+                                            ${day.day}
+                                        </div>
+                                        <i class="fa-solid ${day.icon} text-lg ${hasSnow ? 'text-rad-purple' : 'text-gray-500'} my-1"></i>
+                                        <div class="font-display text-base sm:text-lg leading-none mt-1 ${hasSnow ? 'text-ink-black' : 'text-gray-500'}">
+                                            ${hasSnow ? '+' + day.snowCm + 'CM' : '0CM'}
+                                        </div>
+                                        <div class="text-[10px] font-bold text-gray-700 mt-1">
+                                            ${day.temp} • ${day.wind}
+                                        </div>
+                                    </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+
+                        <!-- 3. WORTH IT? VERDICT STAMP -->
+                        <div class="${verdictBoxBg} border-4 border-ink-black p-3.5 sm:p-4 shadow-zine relative overflow-hidden">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div>
+                                    <div class="inline-flex items-center gap-1.5 ${verdictStampBg} border-2 border-ink-black px-2.5 py-0.5 text-xs font-bold uppercase mb-1 transform -rotate-1">
+                                        <i class="fa-solid ${verdictIcon}"></i> VERDICT: ${resort.verdictBadge}
+                                    </div>
+                                    <h4 class="font-display text-2xl sm:text-3xl uppercase italic tracking-tight leading-none">
+                                        ${resort.verdictHeadline}
+                                    </h4>
+                                    <p class="text-xs font-bold mt-1.5 leading-snug">
+                                        ${resort.verdictSub}
+                                    </p>
+                                </div>
+                                
+                                <!-- Secondary Quick Link to Webcam / Tow Line -->
+                                <button onclick="openWebcamModal('${resort.id}')" class="shrink-0 self-start sm:self-center bg-white text-ink-black border-2 border-ink-black px-2.5 py-1.5 text-[11px] font-bold uppercase hover:bg-acid-yellow cursor-pointer shadow-zine-sm">
+                                    <i class="fa-solid fa-eye mr-1"></i>${resort.category === 'ENGLAND' ? 'TOW LINE / CAM' : 'FULL REPORT / CAM'}
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        // Generate Dynamic Retro Mountain SVG for the Webcam Modal
+        function generateWebcamSVG(resort) {
+            const isPowder = resort.camWeatherType === 'powder';
+            const isPacked = resort.camWeatherType === 'packed';
+
+            // Sky gradient colors based on weather
+            const skyTop = isPowder ? '#1e1b4b' : isPacked ? '#334155' : '#475569';
+            const skyBottom = isPowder ? '#00F0FF' : isPacked ? '#94a3b8' : '#cbd5e1';
+            const mountainFill = isPowder ? '#ffffff' : isPacked ? '#e2e8f0' : '#57534e';
+            const mountainShadow = isPowder ? '#bae6fd' : isPacked ? '#94a3b8' : '#292524';
+
+            // Snowflakes if snowing
+            let snowParticles = '';
+            if (isPowder || isPacked) {
+                for (let i = 0; i < 38; i++) {
+                    const cx = (i * 23) % 800;
+                    const cy = (i * 47) % 450;
+                    const r = (i % 3) + 2;
+                    snowParticles += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffffff" opacity="0.85" />`;
+                }
+            }
+
+            return `
+            <svg viewBox="0 0 800 450" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="${skyTop}"/>
+                        <stop offset="100%" stop-color="${skyBottom}"/>
+                    </linearGradient>
+                </defs>
+                <!-- Sky -->
+                <rect width="800" height="450" fill="url(#skyGrad)"/>
+                
+                <!-- Retro Sun / Moon -->
+                ${isPowder ? '<circle cx="640" cy="110" r="45" fill="#EAFF00" opacity="0.9"/>' : ''}
+
+                <!-- Distant Peaks -->
+                <polygon points="-50,450 180,160 410,450" fill="${mountainShadow}" stroke="#111111" stroke-width="3"/>
+                <polygon points="320,450 560,130 840,450" fill="${mountainFill}" stroke="#111111" stroke-width="3"/>
+                
+                <!-- Main Foreground Ridge -->
+                <polygon points="50,450 360,185 720,450" fill="${mountainFill}" stroke="#111111" stroke-width="4"/>
+                
+                <!-- Jagged Ridge Shadow -->
+                <polygon points="360,185 430,270 390,310 470,380 520,450 720,450" fill="${mountainShadow}" opacity="0.7"/>
+
+                <!-- Ski Pylons / T-Bar Tower -->
+                <line x1="250" y1="360" x2="250" y2="250" stroke="#111111" stroke-width="6"/>
+                <line x1="225" y1="255" x2="275" y2="255" stroke="#FF007F" stroke-width="6"/>
+                <line x1="0" y1="295" x2="800" y2="175" stroke="#111111" stroke-width="2" stroke-dasharray="8,4"/>
+
+                <!-- Piste Marker Poles -->
+                <line x1="480" y1="370" x2="480" y2="335" stroke="#FF007F" stroke-width="5"/>
+                <circle cx="480" cy="332" r="5" fill="#EAFF00"/>
+
+                <!-- Snowfall Particles -->
+                ${snowParticles}
+            </svg>
+            `;
+        }
+
+        // Open Webcam Modal
+        function openWebcamModal(resortId) {
+            activeWebcamId = resortId;
+            const resorts = getActiveResorts();
+            const resort = resorts.find(r => r.id === resortId);
+            if (!resort) return;
+
+            document.getElementById('modal-cam-title').textContent = `${resort.name} // ${resort.camName}`;
+            document.getElementById('modal-cam-elev').textContent = `ELEV: ${resort.elevation}`;
+            document.getElementById('modal-cam-temp').textContent = `TEMP: ${resort.camTemp}`;
+            document.getElementById('modal-cam-status').textContent = `CONDITIONS: ${resort.camVisibility}`;
+            document.getElementById('webcam-scene-container').innerHTML = generateWebcamSVG(resort);
+
+            // Render quick camera switcher buttons at bottom of modal
+            const switcher = document.getElementById('modal-cam-switcher');
+            switcher.innerHTML = resorts.map(r => {
+                const isSelected = r.id === resortId;
+                const shortName = r.id === 'raise' ? 'RAISE' : r.name.split(' ')[0];
+                return `
+                <button onclick="openWebcamModal('${r.id}')" class="px-2 py-1 text-[11px] font-bold uppercase border-2 border-ink-black cursor-pointer ${isSelected ? 'bg-neon-pink text-white' : 'bg-white text-ink-black hover:bg-electric-cyan'}">
+                    ${shortName}
+                </button>
+                `;
+            }).join('');
+
+            const modal = document.getElementById('webcam-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        // Close Webcam Modal
+        function closeWebcamModal(event) {
+            if (event && event.target !== document.getElementById('webcam-modal')) return;
+            const modal = document.getElementById('webcam-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            activeWebcamId = null;
+        }
+
+        // Live VHS Clock Ticker inside Modal
+        setInterval(() => {
+            const clockEl = document.getElementById('modal-cam-clock');
+            if (clockEl && activeWebcamId) {
+                const now = new Date();
+                clockEl.textContent = now.toUTCString().replace('GMT', 'GMT // LIVE');
+            }
+        }, 1000);
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && activeWebcamId) {
+                closeWebcamModal();
+            }
+        });
+
+        // Initial Render
+        renderResorts();
+    </script>
+</body>
+</html>

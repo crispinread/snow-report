@@ -1,0 +1,196 @@
+{
+  "_about": "Static info for each resort. The scraper merges this into site/data/status.json. Edit by hand; coordinates from OpenStreetMap lift lines, drive times are rough estimates from Leeds.",
+  "resorts": [
+    {
+      "id": "weardale",
+      "name": "Weardale Ski Club",
+      "short": "Weardale",
+      "category": "ENGLAND",
+      "region": "North Pennines, Swinhope Head, upper Weardale",
+      "lifts_note": "2 button tows (F1, F2)",
+      "drive_mins": 110,
+      "adapter": "weardale",
+      "forecast_point": {"lat": 54.6951, "lon": -2.1805, "elevation_m": 660},
+      "base": {"lat": 54.7018, "lon": -2.1632},
+      "links": {
+        "official": "https://www.skiweardale.com/",
+        "report": "https://www.skiweardale.com/",
+        "webcams": "https://www.skiweardale.com/",
+        "facebook": "https://www.facebook.com/groups/49230960115/",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Swinhope/6day/mid",
+        "mwis": "https://www.mwis.org.uk/forecasts/english-and-welsh/yorkshire-dales-and-north-pennines"
+      },
+      "webcam_stills": [
+        {"name": "F1 tow", "image": "https://www.skiweardale.com/currentImage/f1.jpg"},
+        {"name": "F2 tow", "image": "https://www.skiweardale.com/currentImage/f2.jpg"}
+      ]
+    },
+    {
+      "id": "yadmoss",
+      "name": "Yad Moss",
+      "short": "Yad Moss",
+      "category": "ENGLAND",
+      "region": "North Pennines, B6277, 11 km south of Alston",
+      "lifts_note": "1 Poma tow (585m)",
+      "drive_mins": 120,
+      "adapter": "yadmoss",
+      "forecast_point": {"lat": 54.7337, "lon": -2.3435, "elevation_m": 715},
+      "base": {"lat": 54.7339, "lon": -2.3567},
+      "links": {
+        "official": "https://www.yadmoss.co.uk/",
+        "report": "https://www.yadmoss.co.uk/snow-report",
+        "webcams": "https://www.yadmoss.co.uk/webcams",
+        "facebook": "https://www.facebook.com/groups/49230960115/",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Yad-Moss/6day/mid",
+        "mwis": "https://www.mwis.org.uk/forecasts/english-and-welsh/yorkshire-dales-and-north-pennines"
+      }
+    },
+    {
+      "id": "allenheads",
+      "name": "Ski Allenheads",
+      "short": "Allenheads",
+      "category": "ENGLAND",
+      "region": "North Pennines, Allenheads village, Northumberland",
+      "lifts_note": "2 rope tows",
+      "drive_mins": 125,
+      "adapter": null,
+      "forecast_point": {"lat": 54.8008, "lon": -2.2149, "elevation_m": 450},
+      "base": {"lat": 54.802, "lon": -2.217},
+      "links": {
+        "official": "https://ski-allenheads.co.uk/",
+        "report": "https://ski-allenheads.co.uk/",
+        "webcams": "http://www.durham.gov.uk/weathercameras?action=detail&camera=13",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Allenheads/6day/mid",
+        "mwis": "https://www.mwis.org.uk/forecasts/english-and-welsh/yorkshire-dales-and-north-pennines"
+      },
+      "webcam_label": "Road cam (Lanehead)"
+    },
+    {
+      "id": "raise",
+      "name": "Lake District Ski Club, Raise",
+      "short": "Raise",
+      "category": "ENGLAND",
+      "region": "Lake District, Raise (Helvellyn), Glenridding. About an hour's walk up",
+      "lifts_note": "1 button tow (360m) + rope tow",
+      "drive_mins": 135,
+      "adapter": null,
+      "no_adapter_note": "The club posts 'go or no go' on X (@RaiseSkiing) and Facebook, not its website.",
+      "forecast_point": {"lat": 54.5487, "lon": -3.0143, "elevation_m": 840},
+      "base": {"lat": 54.5481, "lon": -2.9825},
+      "links": {
+        "official": "https://www.ldscsnowski.co.uk/",
+        "report": "https://x.com/RaiseSkiing",
+        "webcams": "https://x.com/ldscwebcam",
+        "facebook": "https://en-gb.facebook.com/groups/ldscsnowski/",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Raise/6day/mid",
+        "mwis": "https://www.mwis.org.uk/forecasts/english-and-welsh/lake-district"
+      }
+    },
+    {
+      "id": "glenshee",
+      "name": "Glenshee Snowsports Centre",
+      "short": "Glenshee",
+      "category": "SCOTLAND",
+      "region": "Cairngorms, Cairnwell Pass (A93), Braemar",
+      "lifts_note": "21 lifts",
+      "drive_mins": 315,
+      "adapter": "glenshee",
+      "beginner_lifts": ["Dink Dink Poma"],
+      "forecast_point": {"lat": 56.8771, "lon": -3.3714, "elevation_m": 1040},
+      "base": {"lat": 56.8831, "lon": -3.4120},
+      "links": {
+        "official": "https://www.ski-glenshee.co.uk/",
+        "report": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status",
+        "webcams": "https://www.ski-glenshee.co.uk/Webcam",
+        "winterhighland": "https://www.winterhighland.info/snowreports/index.php?resort=gs",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Glenshee/6day/mid",
+        "sais": "https://www.sais.gov.uk/southern-cairngorms/",
+        "mwis": "https://www.mwis.org.uk/forecasts/scottish/southeastern-highlands"
+      }
+    },
+    {
+      "id": "glencoe",
+      "name": "Glencoe Mountain Resort",
+      "short": "Glencoe",
+      "category": "SCOTLAND",
+      "region": "Rannoch Moor / Meall a' Bhuiridh, Glencoe (A82)",
+      "lifts_note": "10 lifts",
+      "drive_mins": 340,
+      "adapter": "glencoe",
+      "forecast_point": {"lat": 56.6179, "lon": -4.8460, "elevation_m": 1050},
+      "base": {"lat": 56.6328, "lon": -4.8279},
+      "links": {
+        "official": "https://www.glencoemountain.co.uk/",
+        "report": "https://www.glencoemountain.co.uk/snow-report/",
+        "webcams": "https://www.glencoemountain.co.uk/webcams/",
+        "winterhighland": "https://www.winterhighland.info/snowreports/index.php?resort=gc",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Glencoe/6day/mid",
+        "sais": "https://www.sais.gov.uk/glencoe/",
+        "mwis": "https://www.mwis.org.uk/forecasts/scottish/west-highlands"
+      }
+    },
+    {
+      "id": "lecht",
+      "name": "The Lecht 2090",
+      "short": "Lecht",
+      "category": "SCOTLAND",
+      "region": "Cairngorms, A939 Cock Bridge to Tomintoul",
+      "lifts_note": "11 lifts",
+      "drive_mins": 360,
+      "adapter": "winterhighland",
+      "forecast_point": {"lat": 57.2030, "lon": -3.2642, "elevation_m": 775},
+      "base": {"lat": 57.2013, "lon": -3.2485},
+      "links": {
+        "official": "https://www.lecht.co.uk/",
+        "report": "https://www.lecht.co.uk/lifts",
+        "webcams": "https://www.lecht.co.uk/#nav-cams",
+        "winterhighland": "https://www.winterhighland.info/snowreports/index.php?resort=lt",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Lecht/6day/mid",
+        "sais": "https://www.sais.gov.uk/northern-cairngorms/",
+        "mwis": "https://www.mwis.org.uk/forecasts/scottish/cairngorms-np-and-monadhliath"
+      }
+    },
+    {
+      "id": "cairngorm",
+      "name": "Cairngorm Mountain",
+      "short": "Cairngorm",
+      "category": "SCOTLAND",
+      "region": "Cairngorms, Glenmore, Aviemore",
+      "lifts_note": "12 lifts + funicular",
+      "drive_mins": 365,
+      "adapter": "cairngorm",
+      "forecast_point": {"lat": 57.1214, "lon": -3.6398, "elevation_m": 1100},
+      "base": {"lat": 57.1350, "lon": -3.6712},
+      "links": {
+        "official": "https://www.cairngormmountain.co.uk/",
+        "report": "https://www.cairngormmountain.co.uk/mountain-report/",
+        "webcams": "https://www.cairngormmountain.co.uk/live-webcams/",
+        "winterhighland": "https://www.winterhighland.info/snowreports/index.php?resort=cg",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Cairngorm/6day/mid",
+        "sais": "https://www.sais.gov.uk/northern-cairngorms/",
+        "mwis": "https://www.mwis.org.uk/forecasts/scottish/cairngorms-np-and-monadhliath"
+      }
+    },
+    {
+      "id": "nevis",
+      "name": "Nevis Range",
+      "short": "Nevis",
+      "category": "SCOTLAND",
+      "region": "Lochaber, Aonach Mòr, Fort William",
+      "lifts_note": "12 lifts incl. gondola",
+      "drive_mins": 370,
+      "adapter": "winterhighland",
+      "forecast_point": {"lat": 56.8219, "lon": -4.9643, "elevation_m": 1200},
+      "base": {"lat": 56.8521, "lon": -4.9987},
+      "links": {
+        "official": "https://www.nevisrange.co.uk/",
+        "report": "https://www.nevisrange.co.uk/mountain-report/",
+        "webcams": "https://www.nevisrange.co.uk/webcams/",
+        "winterhighland": "https://www.winterhighland.info/snowreports/index.php?resort=nr",
+        "snow_forecast": "https://www.snow-forecast.com/resorts/Nevis-Range/6day/mid",
+        "sais": "https://www.sais.gov.uk/lochaber/",
+        "mwis": "https://www.mwis.org.uk/forecasts/scottish/west-highlands"
+      }
+    }
+  ]
+}
