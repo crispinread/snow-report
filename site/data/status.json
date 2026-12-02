@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:19:54Z",
+ "generated_at": "2026-12-02T05:19:08Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
@@ -27,7 +27,7 @@
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2026-12-02T03:19:49Z",
+   "fetched_at": "2026-12-02T05:19:01Z",
    "confidence": "low",
    "error": null,
    "recent_reports": [
@@ -52,12 +52,12 @@
     {
      "name": "F1 tow",
      "image": "https://www.skiweardale.com/currentImage/f1.jpg",
-     "updated_at": "2026-12-02T03:15:03Z"
+     "updated_at": "2026-12-02T05:15:03Z"
     },
     {
      "name": "F2 tow",
      "image": "https://www.skiweardale.com/currentImage/f2.jpg",
-     "updated_at": "2026-12-02T03:16:02Z"
+     "updated_at": "2026-12-02T05:16:02Z"
     }
    ],
    "info": {
@@ -171,7 +171,8 @@
       "gust_max_mph": 22,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -199,7 +200,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2026-12-02T03:19:50Z",
+   "fetched_at": "2026-12-02T05:19:04Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -303,7 +304,8 @@
       "gust_max_mph": 26,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -331,7 +333,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2026-12-02T03:19:50Z",
+   "fetched_at": "2026-12-02T05:19:04Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -435,7 +437,8 @@
       "gust_max_mph": 23,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -463,7 +466,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2026-12-02T03:19:50Z",
+   "fetched_at": "2026-12-02T05:19:04Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -568,7 +571,8 @@
       "gust_max_mph": 20,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -707,7 +711,7 @@
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2026-12-02T03:19:51Z",
+   "fetched_at": "2026-12-02T05:19:04Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -812,7 +816,8 @@
       "gust_max_mph": 17,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -967,7 +972,7 @@
     "name": "Glencoe Mountain Resort",
     "url": "https://www.glencoemountain.co.uk/snow-report/"
    },
-   "fetched_at": "2026-12-02T03:19:52Z",
+   "fetched_at": "2026-12-02T05:19:06Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1071,7 +1076,8 @@
       "gust_max_mph": 5,
       "weather_code": 71
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -1160,7 +1166,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2026-12-02T03:19:53Z",
+   "fetched_at": "2026-12-02T05:19:07Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1264,7 +1270,8 @@
       "gust_max_mph": 8,
       "weather_code": 51
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -1534,7 +1541,7 @@
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2026-12-02T03:19:53Z",
+   "fetched_at": "2026-12-02T05:19:08Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1638,7 +1645,8 @@
       "gust_max_mph": 15,
       "weather_code": 71
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -1727,7 +1735,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2026-12-02T03:19:54Z",
+   "fetched_at": "2026-12-02T05:19:08Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1831,7 +1839,8 @@
       "gust_max_mph": 6,
       "weather_code": 73
      }
-    ]
+    ],
+    "stale": true
    }
   }
  ]
