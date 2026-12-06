@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:45:27Z",
+ "generated_at": "2026-12-06T19:40:20Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
@@ -27,7 +27,7 @@
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2026-12-06T16:45:21Z",
+   "fetched_at": "2026-12-06T19:40:13Z",
    "confidence": "low",
    "error": null,
    "recent_reports": [
@@ -57,7 +57,7 @@
     {
      "name": "F2 tow",
      "image": "https://www.skiweardale.com/currentImage/f2.jpg",
-     "updated_at": "2026-12-06T16:42:02Z"
+     "updated_at": "2026-12-06T19:37:02Z"
     }
    ],
    "info": {
@@ -99,7 +99,7 @@
     },
     "model_note": "Model estimate at 660m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 660,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
@@ -107,14 +107,14 @@
       "precip_mm": 0.0,
       "temp_min_c": 3,
       "temp_max_c": 5,
-      "wind_max_mph": 14,
-      "gust_max_mph": 26,
+      "wind_max_mph": 15,
+      "gust_max_mph": 27,
       "weather_code": 45
      },
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 0.4,
+      "precip_mm": 0.3,
       "temp_min_c": 4,
       "temp_max_c": 5,
       "wind_max_mph": 15,
@@ -199,7 +199,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2026-12-06T16:45:23Z",
+   "fetched_at": "2026-12-06T19:40:16Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -231,7 +231,7 @@
     },
     "model_note": "Model estimate at 715m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 715,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
@@ -246,7 +246,7 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 0.9,
+      "precip_mm": 0.8,
       "temp_min_c": 4,
       "temp_max_c": 5,
       "wind_max_mph": 13,
@@ -331,7 +331,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2026-12-06T16:45:23Z",
+   "fetched_at": "2026-12-06T19:40:16Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -363,7 +363,7 @@
     },
     "model_note": "Model estimate at 450m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 450,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
@@ -378,7 +378,7 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 0.2,
+      "precip_mm": 0.1,
       "temp_min_c": 6,
       "temp_max_c": 7,
       "wind_max_mph": 13,
@@ -463,7 +463,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2026-12-06T16:45:23Z",
+   "fetched_at": "2026-12-06T19:40:16Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -496,12 +496,12 @@
     },
     "model_note": "Model estimate at 840m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 840,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 0.4,
+      "precip_mm": 0.3,
       "temp_min_c": 2,
       "temp_max_c": 4,
       "wind_max_mph": 14,
@@ -511,12 +511,12 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 2.5,
+      "precip_mm": 2.0,
       "temp_min_c": 3,
       "temp_max_c": 4,
       "wind_max_mph": 13,
       "gust_max_mph": 28,
-      "weather_code": 53
+      "weather_code": 51
      },
      {
       "date": "2026-12-08",
@@ -707,7 +707,7 @@
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2026-12-06T16:45:24Z",
+   "fetched_at": "2026-12-06T19:40:17Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -740,17 +740,17 @@
     },
     "model_note": "Model estimate at 1040m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1040,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 1.6,
+      "precip_mm": 1.0,
       "temp_min_c": -3,
       "temp_max_c": 1,
-      "wind_max_mph": 14,
-      "gust_max_mph": 27,
-      "weather_code": 53
+      "wind_max_mph": 15,
+      "gust_max_mph": 29,
+      "weather_code": 51
      },
      {
       "date": "2026-12-07",
@@ -758,8 +758,8 @@
       "precip_mm": 1.3,
       "temp_min_c": 1,
       "temp_max_c": 4,
-      "wind_max_mph": 11,
-      "gust_max_mph": 22,
+      "wind_max_mph": 13,
+      "gust_max_mph": 26,
       "weather_code": 51
      },
      {
@@ -967,7 +967,7 @@
     "name": "Glencoe Mountain Resort",
     "url": "https://www.glencoemountain.co.uk/snow-report/"
    },
-   "fetched_at": "2026-12-06T16:45:25Z",
+   "fetched_at": "2026-12-06T19:40:18Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -999,12 +999,12 @@
     },
     "model_note": "Model estimate at 1050m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1050,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 3.0,
+      "precip_mm": 2.7,
       "temp_min_c": -3,
       "temp_max_c": 3,
       "wind_max_mph": 17,
@@ -1014,11 +1014,11 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 15.3,
+      "precip_mm": 18.9,
       "temp_min_c": 3,
       "temp_max_c": 4,
-      "wind_max_mph": 15,
-      "gust_max_mph": 30,
+      "wind_max_mph": 14,
+      "gust_max_mph": 28,
       "weather_code": 63
      },
      {
@@ -1160,7 +1160,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2026-12-06T16:45:26Z",
+   "fetched_at": "2026-12-06T19:40:19Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1192,12 +1192,12 @@
     },
     "model_note": "Model estimate at 775m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 775,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 0.9,
+      "precip_mm": 0.6,
       "temp_min_c": -4,
       "temp_max_c": 4,
       "wind_max_mph": 14,
@@ -1207,11 +1207,11 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 1.6,
+      "precip_mm": 1.5,
       "temp_min_c": 4,
       "temp_max_c": 7,
-      "wind_max_mph": 13,
-      "gust_max_mph": 27,
+      "wind_max_mph": 14,
+      "gust_max_mph": 30,
       "weather_code": 51
      },
      {
@@ -1270,10 +1270,10 @@
   {
    "id": "cairngorm",
    "name": "Cairngorm Mountain",
-   "status": "partial",
-   "status_for_date": "2026-12-06",
-   "is_provisional": false,
-   "lifts_open": 2,
+   "status": "scheduled",
+   "status_for_date": "2026-12-07",
+   "is_provisional": true,
+   "lifts_open": 1,
    "lifts_total": 13,
    "lifts_label": null,
    "lifts": [
@@ -1294,7 +1294,7 @@
     },
     {
      "name": "Polar Express Trainer Lift",
-     "status": "open",
+     "status": "scheduled",
      "kind": "beginner"
     },
     {
@@ -1356,7 +1356,7 @@
     },
     {
      "name": "Polar Express Learners Area",
-     "status": "open",
+     "status": "scheduled",
      "difficulty": "easy"
     },
     {
@@ -1525,16 +1525,16 @@
     "upper_cm": null,
     "lower_cm": null,
     "last_24h_cm": null,
-    "snow_level_m": 700
+    "snow_level_m": 950
    },
-   "weather_text": "Southerly winds 20-25 at the Top Station, temperature -5°c with clear skies and considerable wind chill. Forecast: Colder weather is forecast over the next few days with some snow showers on the upper mountain. Bright clear weather later into the weekend.",
-   "report_text": "Funicular: Open\nThe Polar Express tow and learners slope is open offering limited snowsports. Reduced price lift passes are available for £25 per person with morning and afternoon slots available to book. Season Pass holders are welcome to come and go as they please.\nThe Mountain Railway is opening at 10AM with the last train up for snowsports at 3:15PM and a special last public service at 3:45PM when Santa will be making an appearance. Due to the loss of light in the afternoon we will be closing the skiers exit doors at 3:45PM so we can ensure all railway passengers are safely down the mountain.\nBeautiful clear weather today so come on up and experience the magic of winter!",
-   "source_updated_at": "2026-12-06T08:48:00Z",
+   "weather_text": "Southerly winds 30-35mph at the Top Station, temperature -5°c with considerable wind chill and hill fog. Forecast: The forecast is mixed for the week ahead, with a milder start and some rain forecast before drying up into the weekend.",
+   "report_text": "Funicular: Open\nAn excellent day on the mountain from snowsports to festive fun with our Santa's Grotto and activities.\nTomorrow the Polar Express tow and learners slope will be open, weather permitting, offering limited snowsports. Reduced price lift passes are available for £25 per person with morning and afternoon slots available to book. Season Pass holders are welcome to come and go as they please.\nThe Mountain Railway is opening at 10AM with the last train up for snowsports at 3:15PM and the last for foot passengers at 3:30PM. Due to the loss of light in the afternoon we will be closing the skiers exit doors at 3:45PM so we can ensure all railway passengers are safely down the mountain.",
+   "source_updated_at": "2026-12-06T17:08:00Z",
    "source": {
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2026-12-06T16:45:27Z",
+   "fetched_at": "2026-12-06T19:40:20Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1566,17 +1566,17 @@
     },
     "model_note": "Model estimate at 1100m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1100,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 1.1,
+      "precip_mm": 0.2,
       "temp_min_c": -2,
-      "temp_max_c": 3,
+      "temp_max_c": 2,
       "wind_max_mph": 20,
       "gust_max_mph": 38,
-      "weather_code": 53
+      "weather_code": 51
      },
      {
       "date": "2026-12-07",
@@ -1584,8 +1584,8 @@
       "precip_mm": 1.9,
       "temp_min_c": 3,
       "temp_max_c": 5,
-      "wind_max_mph": 23,
-      "gust_max_mph": 45,
+      "wind_max_mph": 22,
+      "gust_max_mph": 44,
       "weather_code": 53
      },
      {
@@ -1727,7 +1727,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2026-12-06T16:45:27Z",
+   "fetched_at": "2026-12-06T19:40:20Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1759,12 +1759,12 @@
     },
     "model_note": "Model estimate at 1200m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1200,
-    "fetched_at": "2026-12-06T16:45:20Z",
+    "fetched_at": "2026-12-06T19:40:12Z",
     "days": [
      {
       "date": "2026-12-06",
       "snow_cm": 0,
-      "precip_mm": 5.1,
+      "precip_mm": 5.3,
       "temp_min_c": -3,
       "temp_max_c": 2,
       "wind_max_mph": 16,
@@ -1774,7 +1774,7 @@
      {
       "date": "2026-12-07",
       "snow_cm": 0,
-      "precip_mm": 43.3,
+      "precip_mm": 44.3,
       "temp_min_c": 2,
       "temp_max_c": 3,
       "wind_max_mph": 15,
