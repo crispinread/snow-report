@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:44:42Z",
+ "generated_at": "2026-12-08T18:56:29Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
@@ -27,7 +27,7 @@
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2026-12-08T05:44:34Z",
+   "fetched_at": "2026-12-08T18:56:21Z",
    "confidence": "low",
    "error": null,
    "recent_reports": [
@@ -52,12 +52,12 @@
     {
      "name": "F1 tow",
      "image": "https://www.skiweardale.com/currentImage/f1.jpg",
-     "updated_at": "2026-12-04T12:22:02Z"
+     "updated_at": "2026-12-08T18:56:02Z"
     },
     {
      "name": "F2 tow",
      "image": "https://www.skiweardale.com/currentImage/f2.jpg",
-     "updated_at": "2026-12-08T05:42:02Z"
+     "updated_at": "2026-12-08T18:56:02Z"
     }
    ],
    "info": {
@@ -171,7 +171,8 @@
       "gust_max_mph": 26,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -199,7 +200,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2026-12-08T05:44:36Z",
+   "fetched_at": "2026-12-08T18:56:23Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -303,7 +304,8 @@
       "gust_max_mph": 20,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -331,7 +333,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2026-12-08T05:44:36Z",
+   "fetched_at": "2026-12-08T18:56:23Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -435,7 +437,8 @@
       "gust_max_mph": 22,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -463,7 +466,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2026-12-08T05:44:36Z",
+   "fetched_at": "2026-12-08T18:56:23Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -568,7 +571,8 @@
       "gust_max_mph": 13,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -707,7 +711,7 @@
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2026-12-08T05:44:37Z",
+   "fetched_at": "2026-12-08T18:56:24Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -812,14 +816,15 @@
       "gust_max_mph": 10,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
    "id": "glencoe",
    "name": "Glencoe Mountain Resort",
    "status": "closed",
-   "status_for_date": "2026-12-07",
+   "status_for_date": "2026-12-08",
    "is_provisional": false,
    "lifts_open": 0,
    "lifts_total": 9,
@@ -880,16 +885,16 @@
     "snow_level_m": null
    },
    "weather_text": "Moderate SW wind and some showers",
-   "report_text": "The Access Chairlift opens at 9am.\nSnowmaking is now well underway and we expect to have the sledging slope open by the 12th Dec.\nIn the meantime there are still some large snow patches to play in at the top of the Access Chair.\nBase cafe open from 8am to 4.30pm",
-   "source_updated_at": "2026-12-07T16:41:00Z",
+   "report_text": "The Access Chairlift opens at 9am.\nSnowmaking is now well underway and we expect to have the sledging slope open by the 12th Dec.\nBase cafe open from 8am to 4.30pm\nIn the meantime there are still some large snow patches to play in at the top of the Access Chair.",
+   "source_updated_at": "2026-12-08T16:39:00Z",
    "source": {
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=gc"
    },
-   "fetched_at": "2026-12-08T05:44:41Z",
+   "fetched_at": "2026-12-08T18:56:28Z",
    "confidence": "high",
    "error": null,
-   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 203501 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
+   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 203654 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
    "info": {
     "id": "glencoe",
     "name": "Glencoe Mountain Resort",
@@ -991,7 +996,8 @@
       "gust_max_mph": 10,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -1080,7 +1086,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2026-12-08T05:44:41Z",
+   "fetched_at": "2026-12-08T18:56:28Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1184,16 +1190,17 @@
       "gust_max_mph": 22,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
    "id": "cairngorm",
    "name": "Cairngorm Mountain",
-   "status": "partial",
-   "status_for_date": "2026-12-07",
+   "status": "closed",
+   "status_for_date": "2026-12-08",
    "is_provisional": false,
-   "lifts_open": 2,
+   "lifts_open": 1,
    "lifts_total": 13,
    "lifts_label": null,
    "lifts": [
@@ -1214,7 +1221,7 @@
     },
     {
      "name": "Polar Express Trainer Lift",
-     "status": "open",
+     "status": "closed",
      "kind": "beginner"
     },
     {
@@ -1276,7 +1283,7 @@
     },
     {
      "name": "Polar Express Learners Area",
-     "status": "open",
+     "status": "closed",
      "difficulty": "easy"
     },
     {
@@ -1448,13 +1455,13 @@
     "snow_level_m": 950
    },
    "weather_text": "South westerly winds 30 mph at the Top Station, temperature 0°c with cloud and drizzle. Forecast: The forecast is mixed for the week ahead, with a milder start and some rain forecast before drying up into the weekend.",
-   "report_text": "Funicular: Open\nThe Polar Express tow and learners slope will be open offering limited snowsports. Reduced price lift passes are available for £25 per person with morning and afternoon slots available to book. Season Pass holders are welcome to come and go as they please.\nThe Mountain Railway is opening at 10AM with the last train up for snowsports at 3:15PM and the last for foot passengers at 3:30PM. Due to the loss of light in the afternoon we will be closing the skiers exit doors at 3:45PM so we can ensure all railway passengers are safely down the mountain.\nEquipment rental is available to arrange on the day from our Day Lodge facility!",
-   "source_updated_at": "2026-12-07T17:09:00Z",
+   "report_text": "Funicular: Open\nSnowsports is suspended on the Polar Express slope until colder weather returns later in the week. It is looking like the temperature will drop again on Thursday with some light snow showers which will allow our teams to push snow around with the machines. The Mountain Railway is opening at 10AM with the last train up for foot passengers at 3:30PM.",
+   "source_updated_at": "2026-12-08T18:00:00Z",
    "source": {
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2026-12-08T05:44:42Z",
+   "fetched_at": "2026-12-08T18:56:29Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1558,7 +1565,8 @@
       "gust_max_mph": 16,
       "weather_code": 3
      }
-    ]
+    ],
+    "stale": true
    }
   },
   {
@@ -1647,7 +1655,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2026-12-08T05:44:42Z",
+   "fetched_at": "2026-12-08T18:56:29Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1751,7 +1759,8 @@
       "gust_max_mph": 8,
       "weather_code": 71
      }
-    ]
+    ],
+    "stale": true
    }
   }
  ]
