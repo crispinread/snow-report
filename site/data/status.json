@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:59:35Z",
+ "generated_at": "2026-12-10T01:57:59Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
@@ -27,7 +27,7 @@
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2026-12-09T22:59:27Z",
+   "fetched_at": "2026-12-10T01:57:40Z",
    "confidence": "low",
    "error": null,
    "recent_reports": [
@@ -52,12 +52,12 @@
     {
      "name": "F1 tow",
      "image": "https://www.skiweardale.com/currentImage/f1.jpg",
-     "updated_at": "2026-12-09T22:56:02Z"
+     "updated_at": "2026-12-10T01:56:02Z"
     },
     {
      "name": "F2 tow",
      "image": "https://www.skiweardale.com/currentImage/f2.jpg",
-     "updated_at": "2026-12-09T22:56:02Z"
+     "updated_at": "2026-12-10T01:56:02Z"
     }
    ],
    "info": {
@@ -99,22 +99,12 @@
     },
     "model_note": "Model estimate at 660m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 660,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 3.6,
-      "temp_min_c": 7,
-      "temp_max_c": 8,
-      "wind_max_mph": 25,
-      "gust_max_mph": 45,
-      "weather_code": 55
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 0,
-      "precip_mm": 9.1,
+      "precip_mm": 11.7,
       "temp_min_c": -1,
       "temp_max_c": 8,
       "wind_max_mph": 28,
@@ -125,9 +115,9 @@
       "date": "2026-12-11",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -3,
+      "temp_min_c": -2,
       "temp_max_c": 0,
-      "wind_max_mph": 8,
+      "wind_max_mph": 9,
       "gust_max_mph": 18,
       "weather_code": 3
      },
@@ -135,7 +125,7 @@
       "date": "2026-12-12",
       "snow_cm": 0,
       "precip_mm": 11.7,
-      "temp_min_c": -6,
+      "temp_min_c": -5,
       "temp_max_c": 4,
       "wind_max_mph": 22,
       "gust_max_mph": 38,
@@ -170,6 +160,16 @@
       "wind_max_mph": 25,
       "gust_max_mph": 44,
       "weather_code": 51
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 4.8,
+      "temp_min_c": 2,
+      "temp_max_c": 4,
+      "wind_max_mph": 18,
+      "gust_max_mph": 32,
+      "weather_code": 53
      }
     ]
    }
@@ -199,7 +199,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2026-12-09T22:59:29Z",
+   "fetched_at": "2026-12-10T01:57:54Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -231,22 +231,12 @@
     },
     "model_note": "Model estimate at 715m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 715,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 5.6,
-      "temp_min_c": 6,
-      "temp_max_c": 7,
-      "wind_max_mph": 24,
-      "gust_max_mph": 45,
-      "weather_code": 53
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 0,
-      "precip_mm": 13.5,
+      "precip_mm": 15.8,
       "temp_min_c": -1,
       "temp_max_c": 7,
       "wind_max_mph": 24,
@@ -259,7 +249,7 @@
       "precip_mm": 0.0,
       "temp_min_c": -4,
       "temp_max_c": -1,
-      "wind_max_mph": 7,
+      "wind_max_mph": 8,
       "gust_max_mph": 15,
       "weather_code": 3
      },
@@ -267,7 +257,7 @@
       "date": "2026-12-12",
       "snow_cm": 0,
       "precip_mm": 11.0,
-      "temp_min_c": -5,
+      "temp_min_c": -4,
       "temp_max_c": 4,
       "wind_max_mph": 20,
       "gust_max_mph": 35,
@@ -302,6 +292,16 @@
       "wind_max_mph": 25,
       "gust_max_mph": 44,
       "weather_code": 3
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 5.4,
+      "temp_min_c": 2,
+      "temp_max_c": 3,
+      "wind_max_mph": 18,
+      "gust_max_mph": 32,
+      "weather_code": 53
      }
     ]
    }
@@ -331,7 +331,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2026-12-09T22:59:29Z",
+   "fetched_at": "2026-12-10T01:57:54Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -363,22 +363,12 @@
     },
     "model_note": "Model estimate at 450m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 450,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 2.9,
-      "temp_min_c": 8,
-      "temp_max_c": 9,
-      "wind_max_mph": 20,
-      "gust_max_mph": 37,
-      "weather_code": 53
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 0,
-      "precip_mm": 8.2,
+      "precip_mm": 9.1,
       "temp_min_c": 0,
       "temp_max_c": 9,
       "wind_max_mph": 22,
@@ -389,7 +379,7 @@
       "date": "2026-12-11",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -3,
+      "temp_min_c": -2,
       "temp_max_c": 1,
       "wind_max_mph": 8,
       "gust_max_mph": 15,
@@ -434,6 +424,16 @@
       "wind_max_mph": 24,
       "gust_max_mph": 44,
       "weather_code": 3
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 1.2,
+      "temp_min_c": 3,
+      "temp_max_c": 5,
+      "wind_max_mph": 17,
+      "gust_max_mph": 32,
+      "weather_code": 51
      }
     ]
    }
@@ -463,7 +463,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2026-12-09T22:59:29Z",
+   "fetched_at": "2026-12-10T01:57:54Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -496,26 +496,16 @@
     },
     "model_note": "Model estimate at 840m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 840,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 9.4,
-      "temp_min_c": 6,
-      "temp_max_c": 6,
-      "wind_max_mph": 23,
-      "gust_max_mph": 48,
-      "weather_code": 61
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 0,
-      "precip_mm": 14.7,
+      "precip_mm": 12.0,
       "temp_min_c": -1,
       "temp_max_c": 6,
-      "wind_max_mph": 26,
-      "gust_max_mph": 54,
+      "wind_max_mph": 24,
+      "gust_max_mph": 52,
       "weather_code": 61
      },
      {
@@ -525,14 +515,14 @@
       "temp_min_c": -4,
       "temp_max_c": -1,
       "wind_max_mph": 10,
-      "gust_max_mph": 24,
+      "gust_max_mph": 23,
       "weather_code": 3
      },
      {
       "date": "2026-12-12",
       "snow_cm": 2,
       "precip_mm": 8.7,
-      "temp_min_c": -5,
+      "temp_min_c": -4,
       "temp_max_c": 3,
       "wind_max_mph": 19,
       "gust_max_mph": 34,
@@ -567,6 +557,16 @@
       "wind_max_mph": 23,
       "gust_max_mph": 41,
       "weather_code": 3
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 4.8,
+      "temp_min_c": 2,
+      "temp_max_c": 3,
+      "wind_max_mph": 15,
+      "gust_max_mph": 28,
+      "weather_code": 53
      }
     ]
    }
@@ -707,7 +707,7 @@
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2026-12-09T22:59:30Z",
+   "fetched_at": "2026-12-10T01:57:54Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -740,22 +740,12 @@
     },
     "model_note": "Model estimate at 1040m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1040,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
      {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 2.4,
-      "temp_min_c": 2,
-      "temp_max_c": 3,
-      "wind_max_mph": 23,
-      "gust_max_mph": 46,
-      "weather_code": 55
-     },
-     {
       "date": "2026-12-10",
-      "snow_cm": 0,
-      "precip_mm": 3.5,
+      "snow_cm": 1,
+      "precip_mm": 3.2,
       "temp_min_c": -4,
       "temp_max_c": 4,
       "wind_max_mph": 19,
@@ -768,8 +758,8 @@
       "precip_mm": 0.0,
       "temp_min_c": -5,
       "temp_max_c": -3,
-      "wind_max_mph": 15,
-      "gust_max_mph": 32,
+      "wind_max_mph": 14,
+      "gust_max_mph": 31,
       "weather_code": 3
      },
      {
@@ -810,6 +800,16 @@
       "temp_max_c": 2,
       "wind_max_mph": 25,
       "gust_max_mph": 49,
+      "weather_code": 71
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 0.6,
+      "temp_min_c": -1,
+      "temp_max_c": 0,
+      "wind_max_mph": 22,
+      "gust_max_mph": 43,
       "weather_code": 71
      }
     ]
@@ -886,10 +886,10 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=gc"
    },
-   "fetched_at": "2026-12-09T22:59:34Z",
+   "fetched_at": "2026-12-10T01:57:58Z",
    "confidence": "high",
    "error": null,
-   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 204032 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
+   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 204030 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
    "info": {
     "id": "glencoe",
     "name": "Glencoe Mountain Resort",
@@ -919,27 +919,17 @@
     },
     "model_note": "Model estimate at 1050m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1050,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 8.8,
-      "temp_min_c": 2,
-      "temp_max_c": 5,
-      "wind_max_mph": 20,
-      "gust_max_mph": 39,
-      "weather_code": 61
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 0,
-      "precip_mm": 12.7,
-      "temp_min_c": -5,
+      "precip_mm": 12.5,
+      "temp_min_c": -4,
       "temp_max_c": 5,
-      "wind_max_mph": 21,
-      "gust_max_mph": 41,
-      "weather_code": 63
+      "wind_max_mph": 22,
+      "gust_max_mph": 43,
+      "weather_code": 61
      },
      {
       "date": "2026-12-11",
@@ -947,15 +937,15 @@
       "precip_mm": 0.0,
       "temp_min_c": -5,
       "temp_max_c": -2,
-      "wind_max_mph": 6,
-      "gust_max_mph": 13,
+      "wind_max_mph": 7,
+      "gust_max_mph": 14,
       "weather_code": 3
      },
      {
       "date": "2026-12-12",
       "snow_cm": 9,
       "precip_mm": 13.3,
-      "temp_min_c": -7,
+      "temp_min_c": -4,
       "temp_max_c": 1,
       "wind_max_mph": 14,
       "gust_max_mph": 27,
@@ -990,6 +980,16 @@
       "wind_max_mph": 22,
       "gust_max_mph": 42,
       "weather_code": 73
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 1,
+      "precip_mm": 1.8,
+      "temp_min_c": -1,
+      "temp_max_c": 0,
+      "wind_max_mph": 20,
+      "gust_max_mph": 38,
+      "weather_code": 71
      }
     ]
    }
@@ -1080,7 +1080,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2026-12-09T22:59:34Z",
+   "fetched_at": "2026-12-10T01:57:58Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1112,43 +1112,33 @@
     },
     "model_note": "Model estimate at 775m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 775,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 5.2,
-      "temp_min_c": 4,
-      "temp_max_c": 5,
-      "wind_max_mph": 22,
-      "gust_max_mph": 44,
-      "weather_code": 61
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 1,
-      "precip_mm": 8.2,
-      "temp_min_c": -2,
+      "precip_mm": 7.3,
+      "temp_min_c": -3,
       "temp_max_c": 6,
-      "wind_max_mph": 14,
-      "gust_max_mph": 30,
+      "wind_max_mph": 17,
+      "gust_max_mph": 36,
       "weather_code": 73
      },
      {
       "date": "2026-12-11",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -6,
-      "temp_max_c": -2,
+      "temp_min_c": -5,
+      "temp_max_c": -1,
       "wind_max_mph": 11,
-      "gust_max_mph": 25,
+      "gust_max_mph": 23,
       "weather_code": 3
      },
      {
       "date": "2026-12-12",
       "snow_cm": 7,
       "precip_mm": 14.5,
-      "temp_min_c": -7,
+      "temp_min_c": -6,
       "temp_max_c": 2,
       "wind_max_mph": 16,
       "gust_max_mph": 31,
@@ -1183,6 +1173,16 @@
       "wind_max_mph": 25,
       "gust_max_mph": 48,
       "weather_code": 51
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 0,
+      "precip_mm": 0.0,
+      "temp_min_c": 1,
+      "temp_max_c": 2,
+      "wind_max_mph": 22,
+      "gust_max_mph": 41,
+      "weather_code": 3
      }
     ]
    }
@@ -1454,7 +1454,7 @@
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2026-12-09T22:59:35Z",
+   "fetched_at": "2026-12-10T01:57:59Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1486,36 +1486,26 @@
     },
     "model_note": "Model estimate at 1100m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1100,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
-     {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 4.8,
-      "temp_min_c": 1,
-      "temp_max_c": 4,
-      "wind_max_mph": 24,
-      "gust_max_mph": 48,
-      "weather_code": 61
-     },
      {
       "date": "2026-12-10",
       "snow_cm": 4,
-      "precip_mm": 9.2,
+      "precip_mm": 8.1,
       "temp_min_c": -5,
       "temp_max_c": 4,
-      "wind_max_mph": 24,
-      "gust_max_mph": 48,
-      "weather_code": 75
+      "wind_max_mph": 26,
+      "gust_max_mph": 52,
+      "weather_code": 73
      },
      {
       "date": "2026-12-11",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -6,
-      "temp_max_c": -4,
+      "temp_min_c": -5,
+      "temp_max_c": -3,
       "wind_max_mph": 17,
-      "gust_max_mph": 34,
+      "gust_max_mph": 36,
       "weather_code": 3
      },
      {
@@ -1557,6 +1547,16 @@
       "wind_max_mph": 30,
       "gust_max_mph": 53,
       "weather_code": 73
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 1,
+      "precip_mm": 0.8,
+      "temp_min_c": -2,
+      "temp_max_c": -1,
+      "wind_max_mph": 27,
+      "gust_max_mph": 46,
+      "weather_code": 71
      }
     ]
    }
@@ -1647,7 +1647,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2026-12-09T22:59:35Z",
+   "fetched_at": "2026-12-10T01:57:59Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1679,27 +1679,17 @@
     },
     "model_note": "Model estimate at 1200m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1200,
-    "fetched_at": "2026-12-09T22:59:27Z",
+    "fetched_at": "2026-12-10T01:57:27Z",
     "days": [
      {
-      "date": "2026-12-09",
-      "snow_cm": 0,
-      "precip_mm": 9.8,
-      "temp_min_c": 1,
-      "temp_max_c": 4,
-      "wind_max_mph": 22,
-      "gust_max_mph": 42,
-      "weather_code": 61
-     },
-     {
       "date": "2026-12-10",
-      "snow_cm": 0,
-      "precip_mm": 13.4,
+      "snow_cm": 1,
+      "precip_mm": 13.2,
       "temp_min_c": -5,
       "temp_max_c": 4,
-      "wind_max_mph": 24,
-      "gust_max_mph": 46,
-      "weather_code": 61
+      "wind_max_mph": 26,
+      "gust_max_mph": 49,
+      "weather_code": 63
      },
      {
       "date": "2026-12-11",
@@ -1708,14 +1698,14 @@
       "temp_min_c": -5,
       "temp_max_c": -2,
       "wind_max_mph": 11,
-      "gust_max_mph": 21,
+      "gust_max_mph": 23,
       "weather_code": 3
      },
      {
       "date": "2026-12-12",
       "snow_cm": 11,
       "precip_mm": 15.1,
-      "temp_min_c": -7,
+      "temp_min_c": -5,
       "temp_max_c": 0,
       "wind_max_mph": 10,
       "gust_max_mph": 22,
@@ -1750,6 +1740,16 @@
       "wind_max_mph": 21,
       "gust_max_mph": 44,
       "weather_code": 73
+     },
+     {
+      "date": "2026-12-16",
+      "snow_cm": 1,
+      "precip_mm": 1.9,
+      "temp_min_c": -3,
+      "temp_max_c": -1,
+      "wind_max_mph": 18,
+      "gust_max_mph": 36,
+      "weather_code": 71
      }
     ]
    }
