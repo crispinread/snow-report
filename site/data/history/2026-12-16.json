@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:36:08Z",
+ "generated_at": "2026-12-16T20:35:58Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
@@ -27,7 +27,7 @@
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2026-12-16T18:35:56Z",
+   "fetched_at": "2026-12-16T20:35:46Z",
    "confidence": "low",
    "error": null,
    "recent_reports": [
@@ -57,7 +57,7 @@
     {
      "name": "F2 tow",
      "image": "https://www.skiweardale.com/currentImage/f2.jpg",
-     "updated_at": "2026-12-16T18:35:04Z"
+     "updated_at": "2026-12-16T20:35:04Z"
     }
    ],
    "info": {
@@ -99,7 +99,7 @@
     },
     "model_note": "Model estimate at 660m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 660,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -199,7 +199,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2026-12-16T18:35:58Z",
+   "fetched_at": "2026-12-16T20:35:48Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -231,7 +231,7 @@
     },
     "model_note": "Model estimate at 715m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 715,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -331,7 +331,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2026-12-16T18:35:58Z",
+   "fetched_at": "2026-12-16T20:35:48Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -363,7 +363,7 @@
     },
     "model_note": "Model estimate at 450m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 450,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -463,7 +463,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2026-12-16T18:35:58Z",
+   "fetched_at": "2026-12-16T20:35:48Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -496,7 +496,7 @@
     },
     "model_note": "Model estimate at 840m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 840,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -707,7 +707,7 @@
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2026-12-16T18:35:59Z",
+   "fetched_at": "2026-12-16T20:35:48Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -740,7 +740,7 @@
     },
     "model_note": "Model estimate at 1040m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1040,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -886,7 +886,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=gc"
    },
-   "fetched_at": "2026-12-16T18:36:07Z",
+   "fetched_at": "2026-12-16T20:35:57Z",
    "confidence": "high",
    "error": null,
    "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 190407 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
@@ -919,7 +919,7 @@
     },
     "model_note": "Model estimate at 1050m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1050,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -1080,7 +1080,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2026-12-16T18:36:07Z",
+   "fetched_at": "2026-12-16T20:35:57Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1112,7 +1112,7 @@
     },
     "model_note": "Model estimate at 775m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 775,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -1454,7 +1454,7 @@
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2026-12-16T18:36:08Z",
+   "fetched_at": "2026-12-16T20:35:57Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1486,7 +1486,7 @@
     },
     "model_note": "Model estimate at 1100m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1100,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
@@ -1647,7 +1647,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2026-12-16T18:36:08Z",
+   "fetched_at": "2026-12-16T20:35:58Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1679,7 +1679,7 @@
     },
     "model_note": "Model estimate at 1200m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1200,
-    "fetched_at": "2026-12-16T18:35:55Z",
+    "fetched_at": "2026-12-16T20:35:44Z",
     "days": [
      {
       "date": "2026-12-16",
