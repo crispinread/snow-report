@@ -3,11 +3,12 @@
 //
 // - Page files (HTML, CSS, JS, fonts, icons): served from the cache straight away,
 //   then refreshed in the background, so a change shows up on the next visit.
-// - Snow data (data/status.json): always tries the network first. Only if that
-//   fails does it fall back to the saved copy, marked so the page can say so.
+// - Snow data (status.json, read from GitHub): always tries the network first. Only if
+//   that fails does it fall back to the saved copy, marked so the page can say so.
 // - Anything from another site (e.g. Weardale webcam stills) isn't touched.
 
-const CACHE = "shredradar-v2";
+const CACHE = "shredradar-v3";
+const LIVE_DATA = "https://raw.githubusercontent.com/crispinread/snow-report/main/site/data/status.json"; // same as app.js
 const SHELL = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "fonts/archivo-black.woff2", "fonts/permanent-marker.woff2",
@@ -30,11 +31,11 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   const url = new URL(req.url);
-  if (req.method !== "GET" || url.origin !== location.origin) return;
+  if (req.method !== "GET") return;
+  if (req.url === LIVE_DATA) { e.respondWith(networkFirst(req)); return; }
+  if (url.origin !== location.origin) return;
 
-  if (url.pathname.endsWith("/data/status.json")) {
-    e.respondWith(networkFirst(req));
-  } else if (!url.pathname.includes("/data/")) {
+  if (!url.pathname.includes("/data/")) {
     e.respondWith(staleWhileRevalidate(req, e));
   }
 });
@@ -43,10 +44,11 @@ async function networkFirst(req) {
   const cache = await caches.open(CACHE);
   try {
     const res = await fetch(req, { cache: "no-cache" });
-    if (res.ok) await cache.put("data/status.json", res.clone());
+    if (!res.ok) throw new Error(res.status);
+    await cache.put(LIVE_DATA, res.clone());
     return res;
   } catch (err) {
-    const saved = await cache.match("data/status.json");
+    const saved = await cache.match(LIVE_DATA);
     if (!saved) throw err;
     const headers = new Headers(saved.headers);
     headers.set("X-From-Saved-Copy", "1");
