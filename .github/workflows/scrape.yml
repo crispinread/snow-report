@@ -1,5 +1,5 @@
-# Scheduled scrape: runs the scraper, commits site/data/ if it changed, and the
-# push makes Netlify redeploy the site. Cron times are UTC (GitHub has no time
+# Scheduled scrape: runs the scraper, commits site/data/ if it changed. The page
+# reads that file straight from GitHub, so no Netlify deploy is needed. Cron times are UTC (GitHub has no time
 # zones), so in British Summer Time each run happens an hour later on the clock.
 name: Scrape snow reports
 

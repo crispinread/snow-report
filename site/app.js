@@ -1,5 +1,5 @@
 /* SHREDRADAR // snow.crsp.in
-   Fetches data/status.json (written by the scraper) and renders the cards.
+   Fetches status.json (written by the scraper, read from GitHub) and renders the cards.
    The verdict rules are in computeVerdict() below: one function, on purpose. */
 "use strict";
 
@@ -442,22 +442,60 @@ document.addEventListener("click", (e) => {
 document.getElementById("cam-close").addEventListener("click", () => document.getElementById("cam").close());
 document.getElementById("cam").addEventListener("click", (e) => { if (e.target.id === "cam") e.target.close(); });
 
-fetch("data/status.json", { cache: "no-cache" })
-  .then((r) => {
-    if (!r.ok) throw new Error(r.status);
-    document.getElementById("offline-note").hidden = !r.headers.get("X-From-Saved-Copy");
-    return r.json();
-  })
-  .then((data) => {
-    DATA = DEMO ? demoify(data) : data;
+// The data is read straight from GitHub, where the scraper commits it, so fresh
+// snow data doesn't need a Netlify deploy (the free plan only covers ~20 a month).
+// data/status.json on our own site is just a backup, as old as the last deploy.
+const LIVE_DATA = "https://raw.githubusercontent.com/crispinread/snow-report/main/site/data/status.json";
+const BACKUP_DATA = "data/status.json";
+const IS_LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname); // use your own scrape when developing
+const REFRESH_MS = 5 * 60 * 1000;
+let lastLoad = 0;
+let loading = false;
+
+async function getData(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(r.status);
+  return { data: await r.json(), saved: Boolean(r.headers.get("X-From-Saved-Copy")) };
+}
+
+async function load() {
+  if (loading) return;
+  loading = true;
+  try {
+    let got;
+    let backup = false;
+    try {
+      got = await getData(IS_LOCAL ? BACKUP_DATA : LIVE_DATA);
+    } catch (err) {
+      if (IS_LOCAL || DATA) throw err; // never swap what's on screen for an older backup
+      got = await getData(BACKUP_DATA);
+      backup = true;
+    }
+    DATA = DEMO ? demoify(got.data) : got.data;
+    lastLoad = Date.now();
+    document.getElementById("offline-note").hidden = !(got.saved || backup);
     document.getElementById("demo-banner").hidden = !DEMO;
     render();
-    setInterval(render, 5 * 60 * 1000); // keep "N hours ago" honest if the tab stays open
-  })
-  .catch((err) => {
+  } catch (err) {
+    if (DATA) {
+      document.getElementById("offline-note").hidden = false;
+      render(); // keep the old report, but update its "N hours ago"
+      return;
+    }
     document.getElementById("grid").innerHTML = `<p class="box empty">Couldn't load the snow data (${esc(err.message)}). Try again in a minute, and check the resorts directly.</p>`;
     document.getElementById("weekend-text").textContent = "No data loaded.";
-  });
+  } finally {
+    loading = false;
+  }
+}
+
+load();
+// Phones keep a home-screen app in memory and reopen it without reloading the page,
+// so fetch again when it comes back into view, and every 5 minutes while it's open.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && Date.now() - lastLoad > 60 * 1000) load();
+});
+setInterval(() => { if (document.visibilityState === "visible") load(); }, REFRESH_MS);
 
 // ---------------------------------------------------------------- home screen (PWA)
 // sw.js keeps a copy of the page and the last data so it opens with no signal.

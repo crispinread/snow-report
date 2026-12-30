@@ -6,8 +6,9 @@ Can we ski this weekend? A single page showing lift status, snow reports and a m
 
 1. **GitHub Actions** runs `python -m scraper.run` four times a day ([.github/workflows/scrape.yml](.github/workflows/scrape.yml)).
 2. The scraper reads each resort's own report, works out a status, adds a Met Office model forecast from Open-Meteo, and writes [site/data/status.json](site/data/status.json).
-3. If that file changed, the workflow commits it. The push makes **Netlify** redeploy `site/`, which is plain HTML, CSS and JS with no build step.
-4. The page ([site/app.js](site/app.js)) fetches the JSON and works out each verdict in the browser, so "updated N hours ago" stays accurate.
+3. If that file changed, the workflow commits it to `main`. That's all it takes to go live: data commits don't trigger a deploy.
+4. **Netlify** hosts `site/` (plain HTML, CSS and JS, no build step) and redeploys only when the page itself changes. Each deploy uses 15 of the free plan's 300 monthly credits, so deploying every data commit would run out in days.
+5. The page ([site/app.js](site/app.js)) fetches the JSON from GitHub (`raw.githubusercontent.com`) when it opens, when you come back to it, and every 5 minutes. So the repo has to stay public. It works out each verdict in the browser, so "updated N hours ago" stays accurate.
 
 ## Sources
 
