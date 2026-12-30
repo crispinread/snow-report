@@ -7,7 +7,7 @@
 //   that fails does it fall back to the saved copy, marked so the page can say so.
 // - Anything from another site (e.g. Weardale webcam stills) isn't touched.
 
-const CACHE = "shredradar-v3";
+const CACHE = "shredradar-v4";
 const LIVE_DATA = "https://raw.githubusercontent.com/crispinread/snow-report/main/site/data/status.json"; // same as app.js
 const SHELL = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",

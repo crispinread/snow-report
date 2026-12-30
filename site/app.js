@@ -443,7 +443,7 @@ document.getElementById("cam-close").addEventListener("click", () => document.ge
 document.getElementById("cam").addEventListener("click", (e) => { if (e.target.id === "cam") e.target.close(); });
 
 // The data is read straight from GitHub, where the scraper commits it, so fresh
-// snow data doesn't need a Netlify deploy (the free plan only covers ~20 a month).
+// snow data doesn't need the site to be redeployed.
 // data/status.json on our own site is just a backup, as old as the last deploy.
 const LIVE_DATA = "https://raw.githubusercontent.com/crispinread/snow-report/main/site/data/status.json";
 const BACKUP_DATA = "data/status.json";
