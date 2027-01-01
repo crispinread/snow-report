@@ -7,7 +7,7 @@ Can we ski this weekend? A single page showing lift status, snow reports and a m
 1. **GitHub Actions** runs `python -m scraper.run` four times a day ([.github/workflows/scrape.yml](.github/workflows/scrape.yml)).
 2. The scraper reads each resort's own report, works out a status, adds a Met Office model forecast from Open-Meteo, and writes [site/data/status.json](site/data/status.json).
 3. If that file changed, the workflow commits it to `main`. That's all it takes to go live: data commits don't trigger a deploy.
-4. **Netlify** hosts `site/` (plain HTML, CSS and JS, no build step) and redeploys only when the page itself changes. Each deploy uses 15 of the free plan's 300 monthly credits, so deploying every data commit would run out in days.
+4. **GitHub Pages** hosts `site/` (plain HTML, CSS and JS, no build step). [.github/workflows/pages.yml](.github/workflows/pages.yml) redeploys it only when the page itself changes.
 5. The page ([site/app.js](site/app.js)) fetches the JSON from GitHub (`raw.githubusercontent.com`) when it opens, when you come back to it, and every 5 minutes. So the repo has to stay public. It works out each verdict in the browser, so "updated N hours ago" stays accurate.
 
 ## Sources
@@ -36,8 +36,9 @@ python3 -m http.server -d site 8000                 # view at http://localhost:8
 - `scraper/adapters/base.py`: shared fetching (User-Agent, 10s timeout, 2 retries) and **the status rules**, so all the logic is in one place.
 - `scraper/adapters/*.py`: one parser per source. Each has a pure `parse(html)` so it can be tested against saved pages in `scraper/tests/fixtures/`.
 - `scraper/forecast.py`: Open-Meteo request and the snow estimate.
-- `.github/workflows/`: GitHub runs these files. `scrape.yml` runs on a timer (cron times are UTC because GitHub only uses UTC). `test.yml` runs the tests when scraper code changes.
-- `netlify.toml`: tells Netlify to serve `site/` with no build command, and sets cache and security headers.
+- `.github/workflows/`: GitHub runs these files. `scrape.yml` runs on a timer (cron times are UTC because GitHub only uses UTC). `test.yml` runs the tests when scraper code changes. `pages.yml` publishes the site.
+- `netlify.toml`: left over from Netlify hosting. It only tells Netlify to skip deploys; delete it once the Netlify project is unlinked.
+- `site/CNAME`: records the custom domain. The setting that counts is in the repo's Settings > Pages.
 - `site/manifest.webmanifest`, `site/sw.js`, `site/icons/`: make the page installable on a phone home screen (a "progressive web app"). The manifest gives the name and icons; the service worker keeps a copy of the page and the last data so it opens with no signal. If you rename or add a file the page needs, add it to `SHELL` in `sw.js`.
 - `site/og-image.jpg`: the picture shown when someone shares the link (1200×630, the size WhatsApp, iMessage, Slack and Facebook expect). The `og:` tags in `index.html` point to it.
 - `site/data/history/`: one snapshot per day, kept for later trend views.

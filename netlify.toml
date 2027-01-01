@@ -1,31 +1,7 @@
-# Netlify serves the site/ folder as-is: no build step.
+# The site is hosted on GitHub Pages now (.github/workflows/pages.yml). This file only
+# stops Netlify deploying, and using up credits, while the repo is still linked to it.
+# Once the Netlify project is unlinked or deleted, delete this file too.
 [build]
   publish = "site"
   command = ""
-  # Skip a deploy unless the page itself changed. Data commits don't need one: the page
-  # reads status.json from GitHub. Each deploy costs 15 of the free plan's 300 monthly
-  # credits, so deploying on all ~120 data commits a month would run out in days.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ ':(exclude)site/data' netlify.toml"
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy = "default-src 'self'; img-src 'self' data: https://www.skiweardale.com; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://raw.githubusercontent.com; frame-ancestors 'none'"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    X-Content-Type-Options = "nosniff"
-
-[[headers]]
-  for = "/fonts/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/data/*"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
-
-# The service worker must never be cached by the browser, or updates to it get stuck.
-[[headers]]
-  for = "/sw.js"
-  [headers.values]
-    Cache-Control = "no-cache"
+  ignore = "exit 0"   # 0 means "skip this deploy"
