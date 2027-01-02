@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-02T14:59:43Z",
+ "generated_at": "2027-01-02T17:41:35Z",
  "credits": "Data © each resort; Scottish fallback data © the resort and Winterhighland Ltd. Forecast: Open-Meteo (Met Office UKMO model).",
  "resorts": [
   {
    "id": "weardale",
    "name": "Weardale Ski Club",
    "status": "unknown",
-   "status_for_date": null,
+   "status_for_date": "2027-01-02",
    "is_provisional": false,
    "lifts_open": null,
    "lifts_total": null,
-   "lifts_label": null,
+   "lifts_label": "2 button tows (F1, F2)",
    "lifts": [],
    "runs": [],
    "road_status": null,
@@ -21,36 +21,45 @@
     "snow_level_m": null
    },
    "weather_text": null,
-   "report_text": null,
-   "source_updated_at": null,
+   "report_text": "We are hoping to run the tows tomorrow (Sun 3rd Jan) from 10am if we get the predicted overnight snow.We will update this message in the morning once we have assessed conditions. SLb",
+   "source_updated_at": "2027-01-02T17:06:00Z",
    "source": {
     "name": "Weardale Ski Club",
     "url": "https://www.skiweardale.com/"
    },
-   "fetched_at": "2027-01-02T14:59:39Z",
-   "confidence": "high",
-   "error": "weardale: ParseError: Weardale: no dated snow report entries [HTTP 200, 7211 bytes, server=Apache: '(function(){ setTimeout(function(){ window.location.reload(); }, 5000); }()) One moment, please... .spinner { -webkit-animation: spin 1s ease-out; animation: spin 1s ease-out; } @keyframes spin { 0% {']",
-   "last_good": {
-    "status": "closed",
-    "status_for_date": "2026-12-31",
-    "is_provisional": false,
-    "lifts_open": null,
-    "lifts_total": null,
-    "road_status": null,
-    "snow": {
-     "upper_cm": null,
-     "lower_cm": null,
-     "last_24h_cm": null,
-     "snow_level_m": null
+   "fetched_at": "2027-01-02T17:41:29Z",
+   "confidence": "low",
+   "error": null,
+   "recent_reports": [
+    {
+     "at": "2027-01-02T17:06:00Z",
+     "text": "We are hoping to run the tows tomorrow (Sun 3rd Jan) from 10am if we get the predicted overnight snow.We will update this message in the morning once we have assessed conditions. SLb"
     },
-    "report_text": "Tows wont run till new snow",
-    "source_updated_at": "2026-12-31T17:13:00Z",
-    "source": {
-     "name": "Weardale Ski Club",
-     "url": "https://www.skiweardale.com/"
+    {
+     "at": "2026-12-31T17:13:00Z",
+     "text": "Tows wont run till new snow"
     },
-    "fetched_at": "2027-01-02T13:58:02Z"
-   },
+    {
+     "at": "2026-12-31T11:57:00Z",
+     "text": "Tow will close at 2 today"
+    },
+    {
+     "at": "2026-12-31T10:36:00Z",
+     "text": "Fi1 running"
+    }
+   ],
+   "webcam_stills": [
+    {
+     "name": "F1 tow",
+     "image": "https://www.skiweardale.com/currentImage/f1.jpg",
+     "updated_at": "2027-01-02T17:40:03Z"
+    },
+    {
+     "name": "F2 tow",
+     "image": "https://www.skiweardale.com/currentImage/f2.jpg",
+     "updated_at": "2027-01-02T17:41:03Z"
+    }
+   ],
    "info": {
     "id": "weardale",
     "favourite": true,
@@ -83,16 +92,6 @@
      }
     ]
    },
-   "webcam_stills": [
-    {
-     "name": "F1 tow",
-     "image": "https://www.skiweardale.com/currentImage/f1.jpg"
-    },
-    {
-     "name": "F2 tow",
-     "image": "https://www.skiweardale.com/currentImage/f2.jpg"
-    }
-   ],
    "forecast": {
     "source": {
      "name": "Open-Meteo, Met Office UKMO model",
@@ -100,7 +99,7 @@
     },
     "model_note": "Model estimate at 660m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 660,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
@@ -108,19 +107,19 @@
       "precip_mm": 0.0,
       "temp_min_c": -4,
       "temp_max_c": -1,
-      "wind_max_mph": 14,
-      "gust_max_mph": 28,
+      "wind_max_mph": 16,
+      "gust_max_mph": 31,
       "weather_code": 3
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 2,
-      "precip_mm": 2.2,
+      "snow_cm": 4,
+      "precip_mm": 5.9,
       "temp_min_c": -4,
       "temp_max_c": -1,
-      "wind_max_mph": 18,
-      "gust_max_mph": 33,
-      "weather_code": 73
+      "wind_max_mph": 19,
+      "gust_max_mph": 35,
+      "weather_code": 75
      },
      {
       "date": "2027-01-04",
@@ -200,7 +199,7 @@
     "name": "Yad Moss Snowsports Club",
     "url": "https://www.yadmoss.co.uk/snow-report"
    },
-   "fetched_at": "2027-01-02T14:59:40Z",
+   "fetched_at": "2027-01-02T17:41:31Z",
    "confidence": "high",
    "error": null,
    "badge_text": "Closed for now",
@@ -232,7 +231,7 @@
     },
     "model_note": "Model estimate at 715m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 715,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
@@ -241,24 +240,24 @@
       "temp_min_c": -5,
       "temp_max_c": -2,
       "wind_max_mph": 12,
-      "gust_max_mph": 24,
+      "gust_max_mph": 23,
       "weather_code": 3
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 2,
-      "precip_mm": 2.7,
-      "temp_min_c": -5,
+      "snow_cm": 5,
+      "precip_mm": 7.4,
+      "temp_min_c": -6,
       "temp_max_c": -1,
-      "wind_max_mph": 18,
-      "gust_max_mph": 34,
-      "weather_code": 73
+      "wind_max_mph": 22,
+      "gust_max_mph": 40,
+      "weather_code": 75
      },
      {
       "date": "2027-01-04",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -5,
+      "temp_min_c": -6,
       "temp_max_c": -1,
       "wind_max_mph": 23,
       "gust_max_mph": 39,
@@ -332,7 +331,7 @@
     "name": "Ski Allenheads",
     "url": "https://ski-allenheads.co.uk/"
    },
-   "fetched_at": "2027-01-02T14:59:40Z",
+   "fetched_at": "2027-01-02T17:41:31Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -364,14 +363,14 @@
     },
     "model_note": "Model estimate at 450m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 450,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 0,
       "precip_mm": 0.0,
       "temp_min_c": -3,
-      "temp_max_c": 0,
+      "temp_max_c": 1,
       "wind_max_mph": 12,
       "gust_max_mph": 23,
       "weather_code": 3
@@ -379,7 +378,7 @@
      {
       "date": "2027-01-03",
       "snow_cm": 4,
-      "precip_mm": 7.4,
+      "precip_mm": 6.4,
       "temp_min_c": -4,
       "temp_max_c": 1,
       "wind_max_mph": 16,
@@ -464,7 +463,7 @@
     "name": "Lake District Ski Club, Raise",
     "url": "https://x.com/RaiseSkiing"
    },
-   "fetched_at": "2027-01-02T14:59:40Z",
+   "fetched_at": "2027-01-02T17:41:31Z",
    "confidence": "low",
    "error": null,
    "no_adapter": true,
@@ -497,13 +496,13 @@
     },
     "model_note": "Model estimate at 840m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 840,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 0,
       "precip_mm": 0.0,
-      "temp_min_c": -8,
+      "temp_min_c": -5,
       "temp_max_c": -2,
       "wind_max_mph": 11,
       "gust_max_mph": 27,
@@ -511,13 +510,13 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 4,
-      "precip_mm": 5.7,
+      "snow_cm": 3,
+      "precip_mm": 3.6,
       "temp_min_c": -5,
-      "temp_max_c": -2,
+      "temp_max_c": -1,
       "wind_max_mph": 20,
-      "gust_max_mph": 43,
-      "weather_code": 75
+      "gust_max_mph": 41,
+      "weather_code": 73
      },
      {
       "date": "2027-01-04",
@@ -575,10 +574,10 @@
   {
    "id": "glenshee",
    "name": "Glenshee Snowsports Centre",
-   "status": "partial",
-   "status_for_date": "2027-01-02",
-   "is_provisional": false,
-   "lifts_open": 2,
+   "status": "scheduled",
+   "status_for_date": "2027-01-03",
+   "is_provisional": true,
+   "lifts_open": 0,
    "lifts_total": 22,
    "lifts_label": null,
    "lifts": [
@@ -619,12 +618,12 @@
     },
     {
      "name": "Dink Dink Poma",
-     "status": "open",
+     "status": "scheduled",
      "kind": "beginner"
     },
     {
      "name": "Rope Tow",
-     "status": "open",
+     "status": "scheduled",
      "kind": "beginner"
     },
     {
@@ -701,14 +700,14 @@
     "last_24h_cm": null,
     "snow_level_m": null
    },
-   "weather_text": "Wind Speed 13mph, Temperature -1.8°c, Wind Chill -7.6°c. Forecast: For 1st Jan -2C with mist and sunny spells Moderate North Westerly winds.",
-   "report_text": "Snow Making Ongoing. We will have a sledging area from 31st Dec and also we are running the 2 x beginner slopes for skiing or snowboarding only.",
-   "source_updated_at": "2027-01-02T08:34:00Z",
+   "weather_text": "Wind Speed 7.1mph, Temperature -3.5°c, Wind Chill -7.8°c. Forecast: For 3rd Jan -2C with sunny spells Moderate North Westerly winds.",
+   "report_text": "Snow Making Ongoing. We are running 2 beginner lifts for skiing and boarding and we also have a sledging area - Tickets are required, available from the ticket office. Be aware we may have to limit numbers.",
+   "source_updated_at": "2027-01-02T16:24:00Z",
    "source": {
     "name": "Glenshee Snowsports Centre",
     "url": "https://www.ski-glenshee.co.uk/Glenshee-Lift-Status"
    },
-   "fetched_at": "2027-01-02T14:59:40Z",
+   "fetched_at": "2027-01-02T17:41:32Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -741,13 +740,13 @@
     },
     "model_note": "Model estimate at 1040m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1040,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 1,
-      "precip_mm": 1.2,
-      "temp_min_c": -11,
+      "precip_mm": 1.4,
+      "temp_min_c": -9,
       "temp_max_c": -4,
       "wind_max_mph": 17,
       "gust_max_mph": 39,
@@ -755,19 +754,19 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 3,
-      "precip_mm": 4.3,
+      "snow_cm": 4,
+      "precip_mm": 5.0,
       "temp_min_c": -7,
       "temp_max_c": -4,
-      "wind_max_mph": 15,
-      "gust_max_mph": 34,
+      "wind_max_mph": 14,
+      "gust_max_mph": 33,
       "weather_code": 75
      },
      {
       "date": "2027-01-04",
       "snow_cm": 3,
-      "precip_mm": 3.8,
-      "temp_min_c": -8,
+      "precip_mm": 4.2,
+      "temp_min_c": -9,
       "temp_max_c": -4,
       "wind_max_mph": 21,
       "gust_max_mph": 40,
@@ -887,10 +886,10 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=gc"
    },
-   "fetched_at": "2027-01-02T14:59:42Z",
+   "fetched_at": "2027-01-02T17:41:34Z",
    "confidence": "high",
    "error": null,
-   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 12135 bytes, server=Apache: '(function(){ setTimeout(function(){ window.location.reload(); }, 5000); }()) One moment, please... .spinner { -webkit-animation: spin 1s ease-out; animation: spin 1s ease-out; } @keyframes spin { 0% {']",
+   "fallback_reason": "glencoe: ParseError: Glencoe: no snow-top table [HTTP 200, 191606 bytes, server=Apache: 'Snow Report – Glencoe Mountain img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px} /*# sourceURL=wp-img-auto-sizes-contain-inline-css */ :root{--ast-post-nav-space:0;--ast-']",
    "info": {
     "id": "glencoe",
     "name": "Glencoe Mountain Resort",
@@ -920,12 +919,12 @@
     },
     "model_note": "Model estimate at 1050m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1050,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 3,
-      "precip_mm": 4.1,
+      "precip_mm": 4.3,
       "temp_min_c": -6,
       "temp_max_c": -4,
       "wind_max_mph": 11,
@@ -934,22 +933,22 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 4,
-      "precip_mm": 5.9,
+      "snow_cm": 5,
+      "precip_mm": 7.7,
       "temp_min_c": -8,
       "temp_max_c": -4,
       "wind_max_mph": 12,
-      "gust_max_mph": 25,
+      "gust_max_mph": 26,
       "weather_code": 75
      },
      {
       "date": "2027-01-04",
       "snow_cm": 2,
       "precip_mm": 3.2,
-      "temp_min_c": -8,
+      "temp_min_c": -7,
       "temp_max_c": -3,
-      "wind_max_mph": 19,
-      "gust_max_mph": 36,
+      "wind_max_mph": 20,
+      "gust_max_mph": 39,
       "weather_code": 75
      },
      {
@@ -1081,7 +1080,7 @@
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=lt"
    },
-   "fetched_at": "2027-01-02T14:59:42Z",
+   "fetched_at": "2027-01-02T17:41:34Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1113,13 +1112,13 @@
     },
     "model_note": "Model estimate at 775m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 775,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 2,
       "precip_mm": 3.3,
-      "temp_min_c": -6,
+      "temp_min_c": -7,
       "temp_max_c": -2,
       "wind_max_mph": 15,
       "gust_max_mph": 33,
@@ -1127,8 +1126,8 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 6,
-      "precip_mm": 9.2,
+      "snow_cm": 8,
+      "precip_mm": 11.6,
       "temp_min_c": -6,
       "temp_max_c": -2,
       "wind_max_mph": 14,
@@ -1137,9 +1136,9 @@
      },
      {
       "date": "2027-01-04",
-      "snow_cm": 4,
-      "precip_mm": 5.8,
-      "temp_min_c": -11,
+      "snow_cm": 2,
+      "precip_mm": 3.4,
+      "temp_min_c": -13,
       "temp_max_c": -2,
       "wind_max_mph": 20,
       "gust_max_mph": 39,
@@ -1443,14 +1442,14 @@
     "last_24h_cm": null,
     "snow_level_m": 700
    },
-   "weather_text": "Top Station Weather: 5 -10mph Northerly - 3.0c Hill mist at present Base Station Weather 0 - 5 mph Northerly. -1.0c. Reasonable visibility below mid station. Forecast: Moderate winds are expected throughout the day, staying dry with sunny spells expected",
-   "report_text": "Funicular: Open\nCARPARK IS FULL\nThere is more snow forecast over the coming days, but at the moment there is not sufficient snow to open up any further terrain.\nWe have sold out of advance tickets for the Mountain Railway but there will be availability from the Ticket Office. Please aim to arrive before 12PM or after 2PM if you are looking for tickets for the train as we are exceptionally busy over the lunchtime period. A reminder that the last train up is at 3:30PM.\nWe have sold out of tickets for our beginners patch at the bottom.\nOur floodlit sessions have been extended for the 2nd of January please book online. Season Pass holders are welcome to come along!\nAs there is increased visitors and limited carpark space please utilise public transport or carpool where possible.\nPlease take care on the road winter conditions.",
-   "source_updated_at": "2027-01-02T14:46:00Z",
+   "weather_text": "Top Station Weather: 20 -25mph Northerly - 5.0c Hill mist at present Base Station Weather 0 - 10 mph Northerly. -3.0c. Reasonable visibility below mid station. Forecast: Moderate winds are expected throughout the day, staying dry with sunny spells expected",
+   "report_text": "Funicular: Open\nThere is more snow forecast over the coming days, but at the moment there is not sufficient snow to open up any further terrain.\nWe have sold out of advance tickets for the Mountain Railway but there will be availability from the Ticket Office. Please aim to arrive before 12PM or after 2PM if you are looking for tickets for the train as we are exceptionally busy over the lunchtime period. A reminder that the last train up is at 3:30PM.\nWe have sold out of tickets for our beginners patch at the bottom.\nThere are tickets available for Floodlit Sessions for Sunday evening online now.\nAs there is increased visitors and limited carpark space please utilise public transport or carpool where possible.\nPlease take care on the road winter conditions.",
+   "source_updated_at": "2027-01-02T16:31:00Z",
    "source": {
     "name": "Cairngorm Mountain",
     "url": "https://www.cairngormmountain.co.uk/mountain-report/"
    },
-   "fetched_at": "2027-01-02T14:59:42Z",
+   "fetched_at": "2027-01-02T17:41:35Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1482,12 +1481,12 @@
     },
     "model_note": "Model estimate at 1100m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1100,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
       "snow_cm": 3,
-      "precip_mm": 4.3,
+      "precip_mm": 4.2,
       "temp_min_c": -6,
       "temp_max_c": -4,
       "wind_max_mph": 18,
@@ -1496,19 +1495,19 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 9,
-      "precip_mm": 12.2,
+      "snow_cm": 7,
+      "precip_mm": 9.9,
       "temp_min_c": -7,
       "temp_max_c": -4,
       "wind_max_mph": 15,
-      "gust_max_mph": 36,
+      "gust_max_mph": 33,
       "weather_code": 75
      },
      {
       "date": "2027-01-04",
-      "snow_cm": 3,
-      "precip_mm": 3.8,
-      "temp_min_c": -13,
+      "snow_cm": 4,
+      "precip_mm": 5.9,
+      "temp_min_c": -12,
       "temp_max_c": -4,
       "wind_max_mph": 29,
       "gust_max_mph": 50,
@@ -1637,13 +1636,13 @@
     "snow_level_m": 853
    },
    "weather_text": "WEATHER TOP STATION: see Met Office website - Nevis Range Ski Centre Medium Level",
-   "report_text": "NEVIS RANGE GONDOLA STATUS\nSaturday 2nd January\nOur Mountain Gondola is OPEN at 9.30am.\nThe Climbers Gondola is running everyday from 8.00am - 8.10am.\nWe offer sledging on Top Station free of charge.\nLast Gondola up 3.45pm.\nLast Gondola down 4.00pm.\n***\nBike Uplift\nOur Bike Uplift is CLOSED for season 2026.\nLower Bike Trails stay open all year round.\nWe are aware that there may be damage to some of our lower Mountain Bike Trails. The team are assessing the trails daily. However, if you come across any damage please report it to 01397 705825.\nNEVIS RANGE OPENING TIMES\nNevis Range Base Station is open everyday.\nTrails End Cafe and Bar - 08:00-22:00, 7 days a week\nSnowgoose Restaurant - In line with gondola operating hours\nBase Camp Hotel - Open 7 days a week\nNevis Range Campervan Site - Open 7 days a week\nLower Witches Bike Trails - Open all year round",
-   "source_updated_at": "2027-01-02T09:20:00Z",
+   "report_text": "NEVIS RANGE GONDOLA STATUS\nSunday 3rd January\nOur Mountain Gondola is DUE TO OPEN at 9.30am.\nThe Climbers Gondola is running everyday from 8.00am - 8.10am.\nWe offer sledging on Top Station free of charge.\nLast Gondola up 3.45pm.\nLast Gondola down 4.00pm.\n***\nBike Uplift\nOur Bike Uplift is CLOSED for season 2026.\nLower Bike Trails stay open all year round.\nWe are aware that there may be damage to some of our lower Mountain Bike Trails. The team are assessing the trails daily. However, if you come across any damage please report it to 01397 705825.\nNEVIS RANGE OPENING TIMES\nNevis Range Base Station is open everyday.\nTrails End Cafe and Bar - 08:00-22:00, 7 days a week\nSnowgoose Restaurant - In line with gondola operating hours\nBase Camp Hotel - Open 7 days a week\nNevis Range Campervan Site - Open 7 days a week\nLower Witches Bike Trails - Open all year round",
+   "source_updated_at": "2027-01-02T16:09:00Z",
    "source": {
     "name": "Winterhighland",
     "url": "https://www.winterhighland.info/snowreports/index.php?resort=nr"
    },
-   "fetched_at": "2027-01-02T14:59:43Z",
+   "fetched_at": "2027-01-02T17:41:35Z",
    "confidence": "high",
    "error": null,
    "info": {
@@ -1675,12 +1674,12 @@
     },
     "model_note": "Model estimate at 1200m. Snow = precipitation falling at or below 0.5°C.",
     "elevation_m": 1200,
-    "fetched_at": "2027-01-02T14:59:39Z",
+    "fetched_at": "2027-01-02T17:41:28Z",
     "days": [
      {
       "date": "2027-01-02",
-      "snow_cm": 3,
-      "precip_mm": 4.7,
+      "snow_cm": 2,
+      "precip_mm": 3.5,
       "temp_min_c": -6,
       "temp_max_c": -5,
       "wind_max_mph": 16,
@@ -1689,9 +1688,9 @@
      },
      {
       "date": "2027-01-03",
-      "snow_cm": 4,
-      "precip_mm": 5.3,
-      "temp_min_c": -7,
+      "snow_cm": 5,
+      "precip_mm": 6.7,
+      "temp_min_c": -8,
       "temp_max_c": -5,
       "wind_max_mph": 16,
       "gust_max_mph": 33,
@@ -1701,9 +1700,9 @@
       "date": "2027-01-04",
       "snow_cm": 2,
       "precip_mm": 3.3,
-      "temp_min_c": -10,
+      "temp_min_c": -9,
       "temp_max_c": -4,
-      "wind_max_mph": 19,
+      "wind_max_mph": 21,
       "gust_max_mph": 38,
       "weather_code": 75
      },
